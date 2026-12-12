@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://b0dec2bgtuv47"]
+
+[ext_resource type="PackedScene" uid="uid://cjc8qpx65ru7q" path="res://glb/toilet.glb" id="1_okpi6"]
+
+[node name="toilet" unique_id=738059138 instance=ExtResource("1_okpi6")]

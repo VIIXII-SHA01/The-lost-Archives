@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dl1dhkrw2qowo"]
+
+[ext_resource type="PackedScene" uid="uid://c42daej7pcnkd" path="res://glb/cooler_long.glb" id="1_e3nic"]
+
+[node name="cooler_long" unique_id=136272161 instance=ExtResource("1_e3nic")]

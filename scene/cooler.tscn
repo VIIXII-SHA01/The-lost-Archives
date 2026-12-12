@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://wg8r6hhudh3y"]
+
+[ext_resource type="PackedScene" uid="uid://cqxbgxkkt4ca" path="res://glb/cooler.glb" id="1_ysn1d"]
+
+[node name="cooler" unique_id=25149814 instance=ExtResource("1_ysn1d")]
+
+[node name="node_0" parent="." index="0" unique_id=1022118674]
+transform = Transform3D(1.3546797, 0, 0, 0, -5.289699e-07, -1.5314883, 0, 1.4791068, -5.4770294e-07, 0, 0, 0)

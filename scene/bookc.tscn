@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://c4kqfmlcy64a2"]
+
+[ext_resource type="PackedScene" uid="uid://bicl4xbyx1ijd" path="res://glb/bookc.glb" id="1_7krio"]
+
+[node name="bookc" unique_id=2108744710 instance=ExtResource("1_7krio")]

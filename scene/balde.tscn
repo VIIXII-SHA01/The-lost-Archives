@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b5fa3k2lglif6"]
+
+[ext_resource type="PackedScene" uid="uid://bmebofgjb1a3v" path="res://glb/balde.glb" id="1_5wxv5"]
+[ext_resource type="Texture2D" uid="uid://dktywwsltl324" path="res://textures/balde_texture.webp" id="2_0v3ss"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0v3ss"]
+albedo_texture = ExtResource("2_0v3ss")
+
+[node name="balde" unique_id=215628347 instance=ExtResource("1_5wxv5")]
+
+[node name="node_0" parent="." index="0" unique_id=620663542]
+material_override = SubResource("StandardMaterial3D_0v3ss")

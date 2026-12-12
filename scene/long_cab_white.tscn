@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dxlak4854haff"]
+
+[ext_resource type="PackedScene" uid="uid://m1gcrb5yxpnp" path="res://glb/long_cab_white.glb" id="1_l3dfb"]
+[ext_resource type="Texture2D" uid="uid://cw6a3byphr1nw" path="res://textures/cabinet_txtr.jpg" id="2_wvijb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p2nfo"]
+albedo_texture = ExtResource("2_wvijb")
+uv1_scale = Vector3(3, 3, 1)
+
+[node name="long_cab_white" unique_id=1950494985 instance=ExtResource("1_l3dfb")]
+
+[node name="node_0" parent="." index="0" unique_id=271214073]
+material_override = SubResource("StandardMaterial3D_p2nfo")

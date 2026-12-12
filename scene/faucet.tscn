@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://btmanjf5683sl"]
+
+[ext_resource type="PackedScene" uid="uid://dnfcf8msl2q7t" path="res://glb/faucet.glb" id="1_edv3h"]
+[ext_resource type="Texture2D" uid="uid://dthv7w4wm205m" path="res://textures/railings_stick_BRIGHT_CONTRAST.jpg" id="2_dhvss"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wpkmi"]
+albedo_texture = ExtResource("2_dhvss")
+
+[node name="faucet" unique_id=1929489000 instance=ExtResource("1_edv3h")]
+
+[node name="node_0" parent="." index="0" unique_id=1618605168]
+material_override = SubResource("StandardMaterial3D_wpkmi")

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://df8d5ugbjrj3g"]
+
+[ext_resource type="PackedScene" uid="uid://vtep2lqlgiwl" path="res://glb/short cabinet .glb" id="1_u8m6w"]
+[ext_resource type="Texture2D" uid="uid://cw6a3byphr1nw" path="res://textures/cabinet_txtr.jpg" id="2_fltpr"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_na0o7"]
+albedo_texture = ExtResource("2_fltpr")
+uv1_scale = Vector3(3, 3, 1)
+
+[node name="short cabinet " unique_id=89370819 instance=ExtResource("1_u8m6w")]
+
+[node name="node_0" parent="." index="0" unique_id=892014579]
+transform = Transform3D(1, 0, 0, 0, -3.5762793e-07, -1.2369658, 0, 1, -4.4237348e-07, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_na0o7")

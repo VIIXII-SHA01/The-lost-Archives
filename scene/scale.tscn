@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cjhpbaumgurje"]
+
+[ext_resource type="PackedScene" uid="uid://b7mktjb1hbrw6" path="res://glb/scale.glb" id="1_oe01q"]
+[ext_resource type="Texture2D" uid="uid://5r4khonawdxg" path="res://textures/scale_txtr.jpg" id="2_rv0yv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ue0mw"]
+albedo_texture = ExtResource("2_rv0yv")
+
+[node name="scale" unique_id=2076103309 instance=ExtResource("1_oe01q")]
+
+[node name="node_0" parent="." index="0" unique_id=957058363]
+material_override = SubResource("StandardMaterial3D_ue0mw")

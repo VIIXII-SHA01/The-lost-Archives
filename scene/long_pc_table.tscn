@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://04kbw1g135a5"]
+
+[ext_resource type="PackedScene" uid="uid://difamip6njqhv" path="res://glb/long_pc_table.glb" id="1_bvr2v"]
+[ext_resource type="Texture2D" uid="uid://ckg2d1hms72x4" path="res://textures/long_pc_table_txtr.jpg" id="2_gcvlu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mw7co"]
+albedo_texture = ExtResource("2_gcvlu")
+uv1_scale = Vector3(5, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gcvlu"]
+albedo_texture = ExtResource("2_gcvlu")
+uv1_scale = Vector3(3, 2, 1)
+
+[node name="long_pc_table" unique_id=2106311229 instance=ExtResource("1_bvr2v")]
+
+[node name="Cube" parent="." index="0" unique_id=1227858535]
+material_override = SubResource("StandardMaterial3D_mw7co")
+
+[node name="node_0" parent="." index="1" unique_id=1475978369]
+material_override = SubResource("StandardMaterial3D_gcvlu")

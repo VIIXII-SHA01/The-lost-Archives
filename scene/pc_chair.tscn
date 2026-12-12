@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bphi5fcir2r7s"]
+
+[ext_resource type="PackedScene" uid="uid://dtr0apev7rkci" path="res://glb/pc_chair.glb" id="1_ddeac"]
+[ext_resource type="Texture2D" uid="uid://q6ds7rdtaikg" path="res://textures/pc_chair.jpg" id="2_26s68"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_26s68"]
+albedo_texture = ExtResource("2_26s68")
+uv1_scale = Vector3(3, 3, 1)
+
+[node name="pc_chair" unique_id=1044591611 instance=ExtResource("1_ddeac")]
+
+[node name="node_0" parent="." index="0" unique_id=1627219915]
+material_override = SubResource("StandardMaterial3D_26s68")

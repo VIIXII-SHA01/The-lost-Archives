@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://m351hhxw6li1"]
+
+[ext_resource type="PackedScene" uid="uid://csm5s525ji7n0" path="res://glb/monitor.glb" id="1_3a43u"]
+
+[node name="monitor" unique_id=752622970 instance=ExtResource("1_3a43u")]

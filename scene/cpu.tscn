@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bm7qkax4et1uf"]
+
+[ext_resource type="PackedScene" uid="uid://2j26osdcply6" path="res://glb/cpu.glb" id="1_tqoge"]
+
+[node name="cpu" unique_id=901684876 instance=ExtResource("1_tqoge")]

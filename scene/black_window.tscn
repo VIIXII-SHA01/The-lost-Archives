@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://d172xm47mac8l"]
+
+[ext_resource type="PackedScene" uid="uid://b284434042mj0" path="res://glb/black_window.glb" id="1_y80jx"]
+[ext_resource type="Texture2D" uid="uid://b117bmvjrfjg3" path="res://textures/dirty ceil.jpg" id="2_wijqy"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wijqy"]
+albedo_texture = ExtResource("2_wijqy")
+uv1_scale = Vector3(1, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fjwhl"]
+albedo_texture = ExtResource("2_wijqy")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m74l5"]
+albedo_texture = ExtResource("2_wijqy")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_32l63"]
+transparency = 1
+albedo_color = Color(0, 0, 0.22658296, 1)
+metallic = 1.0
+metallic_specular = 1.0
+roughness = 0.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3b4x0"]
+transparency = 1
+albedo_color = Color(0, 0, 0.22745098, 1)
+metallic = 1.0
+metallic_specular = 1.0
+roughness = 0.0
+
+[node name="black_window" unique_id=586212335 instance=ExtResource("1_y80jx")]
+
+[node name="Cube" parent="." index="0" unique_id=2121768089]
+material_override = SubResource("StandardMaterial3D_wijqy")
+
+[node name="Cube_001" parent="." index="1" unique_id=458819786]
+material_override = SubResource("StandardMaterial3D_fjwhl")
+
+[node name="Cube_002" parent="." index="2" unique_id=158647430]
+material_override = SubResource("StandardMaterial3D_m74l5")
+
+[node name="Cube_003" parent="." index="3" unique_id=1867306382]
+material_override = SubResource("StandardMaterial3D_32l63")
+
+[node name="Cube_004" parent="." index="4" unique_id=1812065713]
+material_override = SubResource("StandardMaterial3D_3b4x0")

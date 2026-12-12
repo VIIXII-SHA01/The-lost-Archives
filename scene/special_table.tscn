@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://b54x56jf6csyi"]
+
+[ext_resource type="PackedScene" uid="uid://dex5uds661vvf" path="res://glb/special_table.glb" id="1_hi7wf"]
+[ext_resource type="Texture2D" uid="uid://bjr7cqon0s5ag" path="res://textures/banig_2048x416.png" id="2_rokyw"]
+[ext_resource type="Texture2D" uid="uid://cw6a3byphr1nw" path="res://textures/cabinet_txtr.jpg" id="3_8ujcw"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_upl4s"]
+albedo_texture = ExtResource("2_rokyw")
+uv1_scale = Vector3(4, 5, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aktyd"]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.7058824)
+albedo_texture = ExtResource("3_8ujcw")
+uv1_scale = Vector3(10, 10, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_474ip"]
+albedo_color = Color(0.51478636, 0.51478636, 0.51478636, 0)
+albedo_texture = ExtResource("3_8ujcw")
+
+[node name="special_table" unique_id=1365691773 instance=ExtResource("1_hi7wf")]
+
+[node name="Cube_002" parent="." index="0" unique_id=17816910]
+transform = Transform3D(1.0230356, 0, 0, 0, 0.006301256, 0, 0, 0, 0.21706952, -0.0066812634, 0.6401074, 0.02383097)
+material_override = SubResource("StandardMaterial3D_upl4s")
+
+[node name="Cube_003" parent="." index="1" unique_id=933852137]
+transform = Transform3D(1.0274969, 0, 0, 0, 0.007075249, 0, 0, 0, 0.2158515, -0.0066812634, 0.6474087, 0.02383097)
+material_override = SubResource("StandardMaterial3D_aktyd")
+
+[node name="node_0" parent="." index="2" unique_id=1406449821]
+transform = Transform3D(2.259902, 0, 0, 0, -8.263155e-07, -1.2436056, 0, 2.3105454, -4.4474805e-07, 0.033785522, 0, 0.05031097)
+material_override = SubResource("StandardMaterial3D_474ip")

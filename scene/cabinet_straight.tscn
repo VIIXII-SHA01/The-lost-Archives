@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://sl6nc6hr0cx5"]
+
+[ext_resource type="PackedScene" uid="uid://bxj58snmkeg54" path="res://glb/cabinet_straight.glb" id="1_ujkjs"]
+[ext_resource type="Texture2D" uid="uid://ov74i5sqrjdd" path="res://textures/table_brown.jpg" id="2_idn06"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_idn06"]
+albedo_texture = ExtResource("2_idn06")
+uv1_scale = Vector3(50, 8, 1)
+
+[node name="cabinet_straight" unique_id=1227718543 instance=ExtResource("1_ujkjs")]
+
+[node name="Cube" parent="." index="0" unique_id=1605833342]
+material_override = SubResource("StandardMaterial3D_idn06")

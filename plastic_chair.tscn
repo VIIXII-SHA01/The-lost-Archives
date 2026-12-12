@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dv2w38ky1s4tt"]
+
+[ext_resource type="PackedScene" uid="uid://rmekpbfoe6pn" path="res://glb/plastic_chair.glb" id="1_v81qc"]
+[ext_resource type="Texture2D" uid="uid://b117bmvjrfjg3" path="res://textures/dirty ceil.jpg" id="2_yx4ut"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7ullp"]
+albedo_texture = ExtResource("2_yx4ut")
+uv1_scale = Vector3(3, 3, 1)
+
+[node name="plastic_chair" unique_id=621344582 instance=ExtResource("1_v81qc")]
+
+[node name="node_0" parent="." index="0" unique_id=176551243]
+material_override = SubResource("StandardMaterial3D_7ullp")

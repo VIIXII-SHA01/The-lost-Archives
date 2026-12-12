@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c872xt74v51ju"]
+
+[ext_resource type="PackedScene" uid="uid://dd8meik5ctohq" path="res://glb/pc_table.glb" id="1_8140x"]
+[ext_resource type="Texture2D" uid="uid://b8hlicv5yjmlg" path="res://textures/flatt_table texture.jpg" id="2_djtqx"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_djtqx"]
+albedo_texture = ExtResource("2_djtqx")
+uv1_scale = Vector3(3, 2, 1)
+
+[node name="pc_table" unique_id=462589054 instance=ExtResource("1_8140x")]
+
+[node name="node_0" parent="." index="0" unique_id=1972198100]
+material_override = SubResource("StandardMaterial3D_djtqx")

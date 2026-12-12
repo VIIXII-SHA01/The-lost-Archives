@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cdc28q63vetny"]
+
+[ext_resource type="PackedScene" uid="uid://bpg8ch7c6fc5q" path="res://glb/mugs_cup.glb" id="1_3ijed"]
+
+[node name="mugs_cup" unique_id=550190450 instance=ExtResource("1_3ijed")]

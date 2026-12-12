@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://sdusklr75jl3"]
+
+[ext_resource type="PackedScene" uid="uid://clen3qk2e71a0" path="res://glb/cabinet_open.glb" id="1_ehksc"]
+[ext_resource type="Texture2D" uid="uid://cw6a3byphr1nw" path="res://textures/cabinet_txtr.jpg" id="2_p2bop"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p2bop"]
+albedo_texture = ExtResource("2_p2bop")
+
+[node name="cabinet_open" unique_id=1781195001 instance=ExtResource("1_ehksc")]
+
+[node name="node_0" parent="." index="0" unique_id=946415278]
+material_override = SubResource("StandardMaterial3D_p2bop")

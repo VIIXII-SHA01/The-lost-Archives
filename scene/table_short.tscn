@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://dolil1r3um0q"]
+
+[ext_resource type="PackedScene" uid="uid://1bi6kjpgb17c" path="res://glb/table_short.glb" id="1_ghqxt"]
+[ext_resource type="Texture2D" uid="uid://ov74i5sqrjdd" path="res://textures/table_brown.jpg" id="2_wl3qc"]
+[ext_resource type="Texture2D" uid="uid://dthv7w4wm205m" path="res://textures/railings_stick_BRIGHT_CONTRAST.jpg" id="3_7cs1n"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wl3qc"]
+albedo_texture = ExtResource("2_wl3qc")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ulks1"]
+albedo_texture = ExtResource("2_wl3qc")
+uv1_scale = Vector3(1, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hchb5"]
+albedo_texture = ExtResource("2_wl3qc")
+uv1_scale = Vector3(1, 4, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8um8p"]
+albedo_texture = ExtResource("2_wl3qc")
+uv1_scale = Vector3(1, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lamt7"]
+albedo_texture = ExtResource("2_wl3qc")
+uv1_scale = Vector3(1, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1cdfu"]
+albedo_texture = ExtResource("2_wl3qc")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v13yt"]
+albedo_texture = ExtResource("2_wl3qc")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1kt51"]
+albedo_texture = ExtResource("2_wl3qc")
+uv1_scale = Vector3(1, 5, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tm617"]
+albedo_texture = ExtResource("2_wl3qc")
+uv1_scale = Vector3(1, 5, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2owk5"]
+albedo_texture = ExtResource("2_wl3qc")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ey7v1"]
+albedo_texture = ExtResource("3_7cs1n")
+uv1_scale = Vector3(5, 2, 1)
+
+[node name="table_short" unique_id=1096729746 instance=ExtResource("1_ghqxt")]
+
+[node name="Cube" parent="." index="0" unique_id=1898012454]
+material_override = SubResource("StandardMaterial3D_wl3qc")
+
+[node name="Cube_001" parent="." index="1" unique_id=605766630]
+material_override = SubResource("StandardMaterial3D_ulks1")
+
+[node name="Cube_002" parent="." index="2" unique_id=206261279]
+material_override = SubResource("StandardMaterial3D_hchb5")
+
+[node name="Cube_003" parent="." index="3" unique_id=1805701010]
+material_override = SubResource("StandardMaterial3D_8um8p")
+
+[node name="Cube_004" parent="." index="4" unique_id=1996226056]
+material_override = SubResource("StandardMaterial3D_lamt7")
+
+[node name="Cube_009" parent="." index="7" unique_id=1916250115]
+material_override = SubResource("StandardMaterial3D_1cdfu")
+
+[node name="Cube_010" parent="." index="8" unique_id=644190398]
+material_override = SubResource("StandardMaterial3D_v13yt")
+
+[node name="Cube_011" parent="." index="9" unique_id=1991020544]
+material_override = SubResource("StandardMaterial3D_1kt51")
+
+[node name="Cube_012" parent="." index="10" unique_id=1996664815]
+material_override = SubResource("StandardMaterial3D_tm617")
+
+[node name="Cube_013" parent="." index="11" unique_id=1533730890]
+material_override = SubResource("StandardMaterial3D_2owk5")
+
+[node name="Sphere" parent="." index="12" unique_id=1393301466]
+material_override = SubResource("StandardMaterial3D_ey7v1")

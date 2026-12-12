@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://c5yt0ae0u1js0"]
+
+[ext_resource type="PackedScene" uid="uid://dw6xnmfn55ym4" path="res://glb/keyboard.glb" id="1_wq48e"]
+
+[node name="keyboard" unique_id=1877373706 instance=ExtResource("1_wq48e")]

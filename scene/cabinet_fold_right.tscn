@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ocs1j4m2qyea"]
+
+[ext_resource type="PackedScene" uid="uid://vnbm1aijmpif" path="res://glb/cabinet_fold_right.glb" id="1_d6a6r"]
+[ext_resource type="Texture2D" uid="uid://ov74i5sqrjdd" path="res://textures/table_brown.jpg" id="2_nyonw"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nyonw"]
+albedo_texture = ExtResource("2_nyonw")
+uv1_scale = Vector3(5, 15, 1)
+
+[node name="cabinet_fold_right" unique_id=1010688000 instance=ExtResource("1_d6a6r")]
+
+[node name="Cube" parent="." index="0" unique_id=1122159687]
+material_override = SubResource("StandardMaterial3D_nyonw")

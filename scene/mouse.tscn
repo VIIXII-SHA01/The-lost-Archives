@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://wtejfbp6far1"]
+
+[ext_resource type="PackedScene" uid="uid://dhmn00pei07u0" path="res://glb/mouse.glb" id="1_gh1e6"]
+[ext_resource type="Texture2D" uid="uid://da4ordcvewtyx" path="res://textures/mouse_txtr.jpg" id="2_tb56o"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tb56o"]
+albedo_texture = ExtResource("2_tb56o")
+
+[node name="mouse" unique_id=361069485 instance=ExtResource("1_gh1e6")]
+
+[node name="node_0" parent="." index="0" unique_id=96964472]
+material_override = SubResource("StandardMaterial3D_tb56o")

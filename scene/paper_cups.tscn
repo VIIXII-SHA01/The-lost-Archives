@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://brpvinh1o16av"]
+
+[ext_resource type="PackedScene" uid="uid://dhtgu3qdoqklh" path="res://glb/paper_cups.glb" id="1_posgw"]
+[ext_resource type="Texture2D" uid="uid://crfilimyxytyf" path="res://textures/pump_bottle.jpg" id="2_lkael"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7i6fj"]
+albedo_texture = ExtResource("2_lkael")
+
+[node name="paper_cups" unique_id=1080525626 instance=ExtResource("1_posgw")]
+
+[node name="node_0" parent="." index="0" unique_id=639973545]
+material_override = SubResource("StandardMaterial3D_7i6fj")

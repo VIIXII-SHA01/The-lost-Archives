@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://codpfhcwy8pi8"]
+
+[ext_resource type="PackedScene" uid="uid://qsgvmg43xfo3" path="res://glb/water_dispenser.glb" id="1_y7b0m"]
+[ext_resource type="Texture2D" uid="uid://dcece4v0jigm6" path="res://textures/wtr_dispenser_white.jpg" id="2_7nctw"]
+[ext_resource type="Texture2D" uid="uid://4f4q05qfeqen" path="res://textures/bottle_txtr.jpg" id="3_kgytp"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_durr1"]
+albedo_texture = ExtResource("2_7nctw")
+uv1_scale = Vector3(0.1, 0.1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7nctw"]
+albedo_texture = ExtResource("2_7nctw")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g7hnd"]
+transparency = 1
+blend_mode = 1
+albedo_texture = ExtResource("3_kgytp")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kgytp"]
+albedo_texture = ExtResource("2_7nctw")
+uv1_scale = Vector3(0.1, 0.1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ecifx"]
+albedo_texture = ExtResource("3_kgytp")
+
+[node name="water_dispenser" unique_id=425727331 instance=ExtResource("1_y7b0m")]
+
+[node name="Cylinder" parent="." index="0" unique_id=79275156]
+material_override = SubResource("StandardMaterial3D_durr1")
+
+[node name="node_0" parent="." index="1" unique_id=1576147878]
+material_override = SubResource("StandardMaterial3D_7nctw")
+
+[node name="node_0_001" parent="." index="2" unique_id=72301998]
+material_override = SubResource("StandardMaterial3D_g7hnd")
+
+[node name="node_0_002" parent="." index="3" unique_id=549614769]
+material_override = SubResource("StandardMaterial3D_kgytp")
+
+[node name="node_0_003" parent="." index="4" unique_id=2014915623]
+material_override = SubResource("StandardMaterial3D_ecifx")

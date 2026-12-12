@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://deh21i5po55ok"]
+
+[ext_resource type="PackedScene" uid="uid://gsqfxuygkh8h" path="res://glb/long_window.glb" id="1_4gch6"]
+[ext_resource type="Texture2D" uid="uid://b117bmvjrfjg3" path="res://textures/dirty ceil.jpg" id="2_1nlxn"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4gch6"]
+albedo_texture = ExtResource("2_1nlxn")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1nlxn"]
+transparency = 1
+albedo_color = Color(0, 0, 0.22745098, 1)
+metallic = 1.0
+metallic_specular = 1.0
+roughness = 0.0
+
+[node name="long_window" unique_id=457460577 instance=ExtResource("1_4gch6")]
+
+[node name="Cube" parent="." index="0" unique_id=1095486465]
+material_override = SubResource("StandardMaterial3D_4gch6")
+
+[node name="Cube_001" parent="." index="1" unique_id=447151267]
+material_override = SubResource("StandardMaterial3D_1nlxn")

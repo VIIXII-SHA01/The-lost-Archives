@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cb0hwmem0wdp1"]
+
+[ext_resource type="PackedScene" uid="uid://djxd8cnddacvs" path="res://glb/syrup_bottle.glb" id="1_lbfrh"]
+[ext_resource type="Texture2D" uid="uid://5cjxtd32updo" path="res://textures/syrup_bottle_txtr.jpg" id="2_aqntj"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s4t4a"]
+albedo_texture = ExtResource("2_aqntj")
+
+[node name="syrup_bottle" unique_id=342268669 instance=ExtResource("1_lbfrh")]
+
+[node name="node_0" parent="." index="0" unique_id=1340771549]
+material_override = SubResource("StandardMaterial3D_s4t4a")
