@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dk6a03wtdd4wr"]
+
+[ext_resource type="PackedScene" uid="uid://bc7q61ehp1d4o" path="res://glb/tv.glb" id="1_qcp28"]
+[ext_resource type="Texture2D" uid="uid://cv07ssmyktwre" path="res://textures/glassy_display.jpg" id="2_4muxh"]
+[ext_resource type="Texture2D" uid="uid://c0sckfoxvj4nv" path="res://textures/tv_body.jpg" id="3_7ij3v"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f1u8v"]
+albedo_texture = ExtResource("2_4muxh")
+uv1_scale = Vector3(1, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ikk47"]
+albedo_texture = ExtResource("3_7ij3v")
+
+[node name="tv" unique_id=1898983127 instance=ExtResource("1_qcp28")]
+
+[node name="Cube" parent="." index="0" unique_id=1796411666]
+transform = Transform3D(0.5035061, 0, 0, 0, 0.29552314, 0, 0, 0, -0.0034084185, -0.06879645, 0.3132536, 0.03585738)
+material_override = SubResource("StandardMaterial3D_f1u8v")
+
+[node name="node_0" parent="." index="1" unique_id=183786179]
+transform = Transform3D(1, 0, 0, 0, -4.9878304e-07, -0.9999998, 0, 1.3946984, -3.576278e-07, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_ikk47")

@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bsedesdiiif41"]
+
+[ext_resource type="PackedScene" uid="uid://mvlda5w1awq6" path="res://glb/wooden_door.glb" id="1_k61uo"]
+
+[node name="wooden_door" unique_id=595263867 instance=ExtResource("1_k61uo")]

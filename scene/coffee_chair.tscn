@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://11snoyxgwvpw"]
+
+[ext_resource type="PackedScene" uid="uid://pa3to43w6r24" path="res://glb/coffee_chair.glb" id="1_p6f0h"]
+
+[node name="coffee_chair" unique_id=1050710031 instance=ExtResource("1_p6f0h")]

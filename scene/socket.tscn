@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://b06wxc00p4wsk"]
+
+[ext_resource type="PackedScene" uid="uid://dg4gw7rjhcnfi" path="res://glb/socket.glb" id="1_3ogqf"]
+
+[node name="socket" unique_id=468006302 instance=ExtResource("1_3ogqf")]

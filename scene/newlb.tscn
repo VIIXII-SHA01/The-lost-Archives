@@ -453,6 +453,10 @@ uv1_scale = Vector3(1, 4, 1)
 albedo_texture = ExtResource("16_bq0my")
 uv1_scale = Vector3(50, 15, 1)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mn7cm"]
+albedo_texture = ExtResource("5_3gacc")
+uv1_scale = Vector3(0, 0.5, 1)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6vpra"]
 albedo_texture = ExtResource("5_3gacc")
 uv1_scale = Vector3(0, 0.5, 1)
@@ -464,6 +468,10 @@ uv1_scale = Vector3(0, 0.5, 1)
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4ek6q"]
 albedo_texture = ExtResource("5_3gacc")
 uv1_scale = Vector3(0, 0.7, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4pcu1"]
+albedo_texture = ExtResource("5_3gacc")
+uv1_scale = Vector3(0, 0.5, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s5h7c"]
 albedo_texture = ExtResource("17_jiqq3")
@@ -1341,91 +1349,91 @@ uv1_scale = Vector3(3, 2, 1)
 
 [node name="newlb" unique_id=138364487 instance=ExtResource("1_ra2gj")]
 
-[node name="Cube_110" type="MeshInstance3D" parent="." index="0" unique_id=696925346]
+[node name="@MeshInstance3D@54620" type="MeshInstance3D" parent="." index="0" unique_id=696925346]
 transform = Transform3D(0, 0, 6.495344, 0, 3.267335, 0, 0.022834362, 0, 0, -17.207724, 3.7245955, -53.916706)
 material_override = SubResource("StandardMaterial3D_hmdb2")
 mesh = SubResource("ArrayMesh_hrs3b")
 
-[node name="Cube" parent="." index="1" unique_id=731864093]
+[node name="Cube" parent="." index="1" unique_id=311460933]
 transform = Transform3D(41.890514, 0, 0, 0, 0.48501995, 0, 0, 0, 10.663626, -12.711274, 0.004692912, 1.2642609)
 material_override = SubResource("StandardMaterial3D_cc5fw")
 
-[node name="Cube_001" parent="." index="2" unique_id=326423570]
+[node name="Cube_001" parent="." index="2" unique_id=517867393]
 material_override = SubResource("StandardMaterial3D_vc7b6")
 
-[node name="Cube_002" parent="." index="3" unique_id=919686488]
+[node name="Cube_002" parent="." index="3" unique_id=267898762]
 material_override = SubResource("StandardMaterial3D_rvd3v")
 
-[node name="Cube_003" parent="." index="4" unique_id=472971494]
+[node name="Cube_003" parent="." index="4" unique_id=179062646]
 material_override = SubResource("StandardMaterial3D_imeco")
 
-[node name="Cube_004" parent="." index="5" unique_id=1175205302]
+[node name="Cube_004" parent="." index="5" unique_id=1100206680]
 material_override = SubResource("StandardMaterial3D_cabpy")
 
-[node name="Cube_005" parent="." index="6" unique_id=1087039841]
+[node name="Cube_005" parent="." index="6" unique_id=552645519]
 material_override = SubResource("StandardMaterial3D_d1u0r")
 
-[node name="Cube_006" parent="." index="7" unique_id=1173848133]
+[node name="Cube_006" parent="." index="7" unique_id=1813623827]
 material_override = SubResource("StandardMaterial3D_pbuc6")
 
-[node name="Cube_007" parent="." index="8" unique_id=1865901010]
+[node name="Cube_007" parent="." index="8" unique_id=251904371]
 material_override = SubResource("StandardMaterial3D_k7qjj")
 
-[node name="Cube_009" parent="." index="10" unique_id=1757652161]
+[node name="Cube_009" parent="." index="10" unique_id=1317289224]
 material_override = SubResource("StandardMaterial3D_i5ucw")
 
-[node name="Cube_010" parent="." index="11" unique_id=677772309]
+[node name="Cube_010" parent="." index="11" unique_id=481176536]
 material_override = SubResource("StandardMaterial3D_avens")
 
-[node name="Cube_011" parent="." index="12" unique_id=2061637181]
+[node name="Cube_011" parent="." index="12" unique_id=1289950578]
 transform = Transform3D(0, 0, 0.05598062, 0, 5.5442257, 0, -6.289021, 0, 0, 8.17292, 5.349634, -14.900461)
 material_override = SubResource("StandardMaterial3D_bvcqi")
 
-[node name="Cube_012" parent="." index="13" unique_id=310512958]
+[node name="Cube_012" parent="." index="13" unique_id=2017237915]
 material_override = SubResource("StandardMaterial3D_grjqn")
 
-[node name="Cube_013" parent="." index="14" unique_id=1125983234]
+[node name="Cube_013" parent="." index="14" unique_id=1686316483]
 material_override = SubResource("StandardMaterial3D_oxwi5")
 
-[node name="Cube_014" parent="." index="15" unique_id=80895971]
+[node name="Cube_014" parent="." index="15" unique_id=1404841990]
 transform = Transform3D(0, 0, 0.05598062, 0, 5.5442257, 0, -6.289021, 0, 0, -54.246605, 5.363044, -14.937119)
 material_override = SubResource("StandardMaterial3D_2qoos")
 
-[node name="Cube_015" parent="." index="16" unique_id=1492864760]
+[node name="Cube_015" parent="." index="16" unique_id=952909208]
 material_override = SubResource("StandardMaterial3D_721ea")
 
-[node name="Cube_016" parent="." index="17" unique_id=297644524]
+[node name="Cube_016" parent="." index="17" unique_id=1239175352]
 material_override = SubResource("StandardMaterial3D_nfl3l")
 
-[node name="Cube_017" parent="." index="18" unique_id=1594760749]
+[node name="Cube_017" parent="." index="18" unique_id=2026040307]
 transform = Transform3D(0, 0, 0.05598062, 0, 5.5442257, 0, -8.7038965, 0, 0, 29.003159, 5.341651, -12.476579)
 material_override = SubResource("StandardMaterial3D_yypd7")
 
-[node name="Cube_018" parent="." index="19" unique_id=19814942]
+[node name="Cube_018" parent="." index="19" unique_id=753291652]
 material_override = SubResource("StandardMaterial3D_ptls1")
 
-[node name="Cube_019" parent="." index="20" unique_id=1023078915]
+[node name="Cube_019" parent="." index="20" unique_id=1209615593]
 material_override = SubResource("StandardMaterial3D_xuow3")
 
-[node name="Cube_020" parent="." index="21" unique_id=1811448825]
+[node name="Cube_020" parent="." index="21" unique_id=2067465809]
 material_override = SubResource("StandardMaterial3D_mswit")
 
-[node name="Cube_021" parent="." index="22" unique_id=794216672]
+[node name="Cube_021" parent="." index="22" unique_id=1042685705]
 material_override = SubResource("StandardMaterial3D_22mme")
 
-[node name="Cube_022" parent="." index="23" unique_id=2097574440]
+[node name="Cube_022" parent="." index="23" unique_id=1088389671]
 material_override = SubResource("StandardMaterial3D_28qnp")
 
-[node name="Cube_023" parent="." index="24" unique_id=812902667]
+[node name="Cube_023" parent="." index="24" unique_id=1092158683]
 material_override = SubResource("StandardMaterial3D_carjy")
 
-[node name="Cube_024" parent="." index="25" unique_id=847561024]
+[node name="Cube_024" parent="." index="25" unique_id=1369368512]
 material_override = SubResource("StandardMaterial3D_bw264")
 
-[node name="Cube_025" parent="." index="26" unique_id=638514330]
+[node name="Cube_025" parent="." index="26" unique_id=1924380356]
 material_override = SubResource("StandardMaterial3D_w2jyu")
 
-[node name="Cube_026" parent="." index="27" unique_id=1431083769]
+[node name="Cube_026" parent="." index="27" unique_id=840315736]
 material_override = SubResource("StandardMaterial3D_88b6p")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cube_026" index="0" unique_id=1220764069]
@@ -1433,932 +1441,938 @@ material_override = SubResource("StandardMaterial3D_88b6p")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_026/StaticBody3D" index="0" unique_id=585068846]
 shape = SubResource("ConcavePolygonShape3D_jjgsb")
 
-[node name="Cube_027" parent="." index="28" unique_id=1375484176]
+[node name="Cube_027" parent="." index="28" unique_id=799439799]
 material_override = SubResource("StandardMaterial3D_n72va")
 
-[node name="Cube_028" parent="." index="29" unique_id=1272769088]
+[node name="Cube_028" parent="." index="29" unique_id=160167410]
 material_override = SubResource("StandardMaterial3D_obk6t")
 
-[node name="Cube_029" parent="." index="30" unique_id=1952667529]
+[node name="Cube_029" parent="." index="30" unique_id=705901264]
 material_override = SubResource("StandardMaterial3D_4qpol")
 
-[node name="Cube_030" parent="." index="31" unique_id=1201758851]
+[node name="Cube_030" parent="." index="31" unique_id=409369725]
 material_override = SubResource("StandardMaterial3D_1hnos")
 
-[node name="Cube_032" parent="." index="33" unique_id=1865636965]
+[node name="Cube_032" parent="." index="33" unique_id=1149098435]
 material_override = SubResource("StandardMaterial3D_nq31x")
 
-[node name="Cube_033" parent="." index="34" unique_id=1652200287]
+[node name="Cube_033" parent="." index="34" unique_id=771422725]
 material_override = SubResource("StandardMaterial3D_j55i1")
 
-[node name="Cube_034" parent="." index="35" unique_id=594302686]
+[node name="Cube_034" parent="." index="35" unique_id=1001653456]
 material_override = SubResource("StandardMaterial3D_blu6q")
 
-[node name="Cube_035" parent="." index="36" unique_id=669772320]
+[node name="Cube_035" parent="." index="36" unique_id=680376766]
 transform = Transform3D(15.868515, 0, 0, 0, 0.25925434, 0, 0, 0, 18.980803, -16.484388, 9.097446, 30.875805)
 material_override = SubResource("StandardMaterial3D_nmbjs")
 
-[node name="Cube_036" parent="." index="37" unique_id=1306045487]
+[node name="Cube_036" parent="." index="37" unique_id=1025502527]
 material_override = SubResource("StandardMaterial3D_kq1yx")
 
-[node name="Cube_037" parent="." index="38" unique_id=781184629]
+[node name="Cube_037" parent="." index="38" unique_id=1257607716]
 transform = Transform3D(13.200013, 0, 0, 0, 0.48501995, 0, 0, 0, 5.9405775, -41.541214, 11.223063, -15.224608)
 material_override = SubResource("StandardMaterial3D_k3a1s")
 
-[node name="Cube_038" parent="." index="39" unique_id=1109270069]
+[node name="Cube_038" parent="." index="39" unique_id=1744417756]
 material_override = SubResource("StandardMaterial3D_4pn5p")
 
-[node name="Cube_039" parent="." index="40" unique_id=846445999]
+[node name="Cube_039" parent="." index="40" unique_id=32775019]
 material_override = SubResource("StandardMaterial3D_idt0g")
 
-[node name="Cube_040" parent="." index="41" unique_id=1700894880]
+[node name="Cube_040" parent="." index="41" unique_id=1736211836]
 material_override = SubResource("StandardMaterial3D_mmxku")
 
-[node name="Cube_041" parent="." index="42" unique_id=202197416]
+[node name="Cube_041" parent="." index="42" unique_id=1969627388]
 material_override = SubResource("StandardMaterial3D_xestg")
 
-[node name="Cube_042" parent="." index="43" unique_id=804299675]
+[node name="Cube_042" parent="." index="43" unique_id=2143821417]
 material_override = SubResource("StandardMaterial3D_y5d3l")
 
-[node name="Cube_043" parent="." index="44" unique_id=99661865]
+[node name="Cube_043" parent="." index="44" unique_id=1464671774]
 material_override = SubResource("StandardMaterial3D_0q6mp")
 
-[node name="Cube_044" parent="." index="45" unique_id=1164534933]
+[node name="Cube_044" parent="." index="45" unique_id=1911224328]
 material_override = SubResource("StandardMaterial3D_cq2dl")
 
-[node name="Cube_045" parent="." index="46" unique_id=128023658]
+[node name="Cube_045" parent="." index="46" unique_id=1381837291]
 material_override = SubResource("StandardMaterial3D_uhgwx")
 
-[node name="Cube_046" parent="." index="47" unique_id=1544308268]
+[node name="Cube_046" parent="." index="47" unique_id=1641121187]
 material_override = SubResource("StandardMaterial3D_715c4")
 
-[node name="Cube_047" parent="." index="48" unique_id=7662823]
+[node name="Cube_047" parent="." index="48" unique_id=1536940413]
 material_override = SubResource("StandardMaterial3D_4uo5n")
 
-[node name="Cube_048" parent="." index="49" unique_id=440017246]
+[node name="Cube_048" parent="." index="49" unique_id=724754242]
 material_override = SubResource("StandardMaterial3D_w3fkq")
 
-[node name="Cube_049" parent="." index="50" unique_id=1936689687]
+[node name="Cube_049" parent="." index="50" unique_id=261595959]
 material_override = SubResource("StandardMaterial3D_o1kbi")
 
-[node name="Cube_050" parent="." index="51" unique_id=1652540490]
+[node name="Cube_050" parent="." index="51" unique_id=1255283000]
 transform = Transform3D(7.91944, 0, 0, 0, 0.48501995, 0, 0, 0, 11.967703, -61.809097, 11.226432, -0.1326828)
 material_override = SubResource("StandardMaterial3D_krhr8")
 
-[node name="Cube_051" parent="." index="52" unique_id=1360803157]
+[node name="Cube_051" parent="." index="52" unique_id=366629041]
 material_override = SubResource("StandardMaterial3D_5y4ii")
 
-[node name="Cube_052" parent="." index="53" unique_id=963859505]
+[node name="Cube_052" parent="." index="53" unique_id=1325591028]
 transform = Transform3D(-6.7686515, 0, 0, 0, 0.48501995, 0, 0, 0, 11.781694, -30.755627, 0.00067281723, -54.37643)
 material_override = SubResource("StandardMaterial3D_nid8x")
 
-[node name="Cube_053" parent="." index="54" unique_id=1670156668]
+[node name="Cube_053" parent="." index="54" unique_id=748021434]
 material_override = SubResource("StandardMaterial3D_bxdwj")
 
-[node name="Cube_054" parent="." index="55" unique_id=717864198]
+[node name="Cube_054" parent="." index="55" unique_id=2087940859]
 material_override = SubResource("StandardMaterial3D_cn01n")
 
-[node name="Cube_055" parent="." index="56" unique_id=1179317758]
+[node name="Cube_055" parent="." index="56" unique_id=618691711]
 material_override = SubResource("StandardMaterial3D_f7j40")
 
-[node name="Cube_056" parent="." index="57" unique_id=1536615590]
+[node name="Cube_056" parent="." index="57" unique_id=261632655]
 material_override = SubResource("StandardMaterial3D_8aewf")
 
-[node name="Cube_057" parent="." index="58" unique_id=1118353614]
+[node name="Cube_057" parent="." index="58" unique_id=1242776680]
 material_override = SubResource("StandardMaterial3D_cp5c0")
 
-[node name="Cube_058" parent="." index="59" unique_id=1421927536]
+[node name="Cube_058" parent="." index="59" unique_id=1857295208]
 material_override = SubResource("StandardMaterial3D_tp8bv")
 
-[node name="Cube_059" parent="." index="60" unique_id=34807034]
+[node name="Cube_059" parent="." index="60" unique_id=77607763]
 material_override = SubResource("StandardMaterial3D_7fr3g")
 
-[node name="Cube_060" parent="." index="61" unique_id=2088290047]
+[node name="Cube_060" parent="." index="61" unique_id=1961407919]
 material_override = SubResource("StandardMaterial3D_xvgej")
 
-[node name="Cube_064" parent="." index="65" unique_id=1907444791]
+[node name="Cube_064" parent="." index="65" unique_id=1368122360]
 transform = Transform3D(10.467226, 0, 0, 0, 5.5442257, 0, 0, 0, 0.05598062, 18.657501, 5.349634, -21.354359)
 material_override = SubResource("StandardMaterial3D_m4xml")
 
-[node name="Cube_065" parent="." index="66" unique_id=1699324168]
+[node name="Cube_065" parent="." index="66" unique_id=1243840129]
 material_override = SubResource("StandardMaterial3D_vdcg8")
 
-[node name="Cube_066" parent="." index="67" unique_id=2130719587]
+[node name="Cube_066" parent="." index="67" unique_id=147948510]
 material_override = SubResource("StandardMaterial3D_6n87t")
 
-[node name="Cube_067" parent="." index="68" unique_id=116013136]
+[node name="Cube_067" parent="." index="68" unique_id=956249689]
 material_override = SubResource("StandardMaterial3D_ytsab")
 
-[node name="Cube_068" parent="." index="69" unique_id=447534191]
+[node name="Cube_068" parent="." index="69" unique_id=151038570]
 material_override = SubResource("StandardMaterial3D_xhqad")
 
-[node name="Cube_069" parent="." index="70" unique_id=1521578272]
+[node name="Cube_069" parent="." index="70" unique_id=185388759]
 material_override = SubResource("StandardMaterial3D_2mhti")
 
-[node name="Cube_070" parent="." index="71" unique_id=1464698893]
+[node name="Cube_070" parent="." index="71" unique_id=928618561]
 material_override = SubResource("StandardMaterial3D_x602l")
 
-[node name="Cube_071" parent="." index="72" unique_id=1719637773]
+[node name="Cube_071" parent="." index="72" unique_id=153375806]
 material_override = SubResource("StandardMaterial3D_lvg6x")
 
-[node name="Cube_072" parent="." index="73" unique_id=1725148444]
+[node name="Cube_072" parent="." index="73" unique_id=1111748028]
 material_override = SubResource("StandardMaterial3D_k42om")
 
-[node name="Cube_073" parent="." index="74" unique_id=2122330263]
+[node name="Cube_073" parent="." index="74" unique_id=1034242777]
 material_override = SubResource("StandardMaterial3D_taj6w")
 
-[node name="Cube_074" parent="." index="75" unique_id=957193542]
+[node name="Cube_074" parent="." index="75" unique_id=547701877]
 material_override = SubResource("StandardMaterial3D_njukd")
 
-[node name="Cube_075" parent="." index="76" unique_id=327694547]
+[node name="Cube_075" parent="." index="76" unique_id=1538353285]
 material_override = SubResource("StandardMaterial3D_72qrk")
 
-[node name="Cube_077" parent="." index="78" unique_id=1734389603]
+[node name="Cube_077" parent="." index="78" unique_id=1055683022]
 material_override = SubResource("StandardMaterial3D_73fpq")
 
-[node name="Cube_078" parent="." index="79" unique_id=755745015]
+[node name="Cube_078" parent="." index="79" unique_id=2024300268]
 material_override = SubResource("StandardMaterial3D_61atu")
 
-[node name="Cube_079" parent="." index="80" unique_id=290984615]
+[node name="Cube_079" parent="." index="80" unique_id=1630256804]
 material_override = SubResource("StandardMaterial3D_uh8hl")
 
-[node name="Cube_080" parent="." index="81" unique_id=79571164]
+[node name="Cube_080" parent="." index="81" unique_id=1306478869]
 material_override = SubResource("StandardMaterial3D_872mi")
 
-[node name="Cube_081" parent="." index="82" unique_id=2053453580]
+[node name="Cube_081" parent="." index="82" unique_id=771146344]
 material_override = SubResource("StandardMaterial3D_6qls6")
 
-[node name="Cube_082" parent="." index="83" unique_id=1986804251]
+[node name="Cube_082" parent="." index="83" unique_id=2120415697]
 material_override = SubResource("StandardMaterial3D_4hjon")
 
-[node name="Cube_087" parent="." index="88" unique_id=552855818]
+[node name="Cube_087" parent="." index="88" unique_id=59769294]
 material_override = SubResource("StandardMaterial3D_ef8vw")
 
-[node name="Cube_088" parent="." index="89" unique_id=2129862342]
+[node name="Cube_088" parent="." index="89" unique_id=483026484]
 material_override = SubResource("StandardMaterial3D_y27b8")
 
-[node name="Cube_089" parent="." index="90" unique_id=241851074]
+[node name="Cube_089" parent="." index="90" unique_id=1281345968]
 material_override = SubResource("StandardMaterial3D_6imua")
 
-[node name="Cube_090" parent="." index="91" unique_id=131818555]
+[node name="Cube_090" parent="." index="91" unique_id=1344091466]
 material_override = SubResource("StandardMaterial3D_cg4wh")
 
-[node name="Cube_091" parent="." index="92" unique_id=470125141]
+[node name="Cube_091" parent="." index="92" unique_id=622926723]
 transform = Transform3D(6.6315675, 0, 0, 0, 5.5442257, 0, 0, 0, 0.05598062, -75.766365, 5.349634, 11.843797)
 material_override = SubResource("StandardMaterial3D_1j2nf")
 
-[node name="Cube_092" parent="." index="93" unique_id=1384164800]
+[node name="Cube_092" parent="." index="93" unique_id=1411499295]
 transform = Transform3D(6.330802, 0, 0, 0, 5.5442257, 0, 0, 0, 0.05598062, 1.9701064, 5.349634, -21.358236)
 material_override = SubResource("StandardMaterial3D_ya7pm")
 
-[node name="Cube_093" parent="." index="94" unique_id=2112259724]
+[node name="Cube_093" parent="." index="94" unique_id=1450541903]
 material_override = SubResource("StandardMaterial3D_vjnyq")
 
-[node name="Cube_094" parent="." index="95" unique_id=410652744]
+[node name="Cube_094" parent="." index="95" unique_id=1699647446]
 material_override = SubResource("StandardMaterial3D_s1u38")
 
-[node name="Cube_095" parent="." index="96" unique_id=1887931066]
+[node name="Cube_095" parent="." index="96" unique_id=2031581220]
 material_override = SubResource("StandardMaterial3D_nilsx")
 
-[node name="Cube_096" parent="." index="97" unique_id=1593308168]
+[node name="Cube_096" parent="." index="97" unique_id=1211880419]
 material_override = SubResource("StandardMaterial3D_k5we6")
 
-[node name="Cube_097" parent="." index="98" unique_id=749016155]
+[node name="Cube_097" parent="." index="98" unique_id=485566793]
 material_override = SubResource("StandardMaterial3D_dgmhi")
 
-[node name="Cube_098" parent="." index="99" unique_id=536500543]
+[node name="Cube_098" parent="." index="99" unique_id=1104709078]
 transform = Transform3D(5.8028507, 0, 0, 0, 5.5442257, 0, 0, 0, 0.05598062, -38.317013, 5.349634, 41.65803)
 material_override = SubResource("StandardMaterial3D_fj8dg")
 
-[node name="Cube_099" parent="." index="100" unique_id=1479129278]
+[node name="Cube_099" parent="." index="100" unique_id=1488817480]
 material_override = SubResource("StandardMaterial3D_bdv4f")
 
-[node name="Cube_100" parent="." index="101" unique_id=500004741]
+[node name="Cube_100" parent="." index="101" unique_id=2047227588]
 material_override = SubResource("StandardMaterial3D_cmf7m")
 
-[node name="Cube_101" parent="." index="102" unique_id=1813294934]
+[node name="Cube_101" parent="." index="102" unique_id=1750342171]
 material_override = SubResource("StandardMaterial3D_c5nfx")
 
-[node name="Cube_102" parent="." index="103" unique_id=1635357615]
+[node name="Cube_102" parent="." index="103" unique_id=906945139]
 material_override = SubResource("StandardMaterial3D_fo4em")
 
-[node name="Cube_103" parent="." index="104" unique_id=1266633527]
+[node name="Cube_103" parent="." index="104" unique_id=1666755076]
 material_override = SubResource("StandardMaterial3D_aop0w")
 
-[node name="Cube_104" parent="." index="105" unique_id=699529461]
+[node name="Cube_104" parent="." index="105" unique_id=827778975]
 transform = Transform3D(17.589869, 0, 0, 0, 0.48501995, 0, 0, 0, 5.9405775, 12.054437, 11.222545, -15.371544)
 
-[node name="Cube_105" parent="." index="106" unique_id=1833790487]
+[node name="Cube_105" parent="." index="106" unique_id=1415313098]
 material_override = SubResource("StandardMaterial3D_bhsf3")
 
-[node name="Cube_107" parent="." index="107" unique_id=1796165002]
+[node name="Cube_106" parent="." index="107" unique_id=958895591]
+material_override = SubResource("StandardMaterial3D_mn7cm")
+
+[node name="Cube_107" parent="." index="108" unique_id=57645266]
 material_override = SubResource("StandardMaterial3D_6vpra")
 
-[node name="Cube_108" parent="." index="108" unique_id=972649078]
+[node name="Cube_108" parent="." index="109" unique_id=378999700]
 material_override = SubResource("StandardMaterial3D_2pyo3")
 
-[node name="Cube_109" parent="." index="109" unique_id=758396596]
+[node name="Cube_109" parent="." index="110" unique_id=2098302903]
 material_override = SubResource("StandardMaterial3D_4ek6q")
 
-[node name="Cube_111" parent="." index="110" unique_id=215338294]
+[node name="Cube_110" parent="." index="111" unique_id=488673402]
+material_override = SubResource("StandardMaterial3D_4pcu1")
+
+[node name="Cube_111" parent="." index="112" unique_id=313479196]
 material_override = SubResource("StandardMaterial3D_s5h7c")
 
-[node name="Cube_112" parent="." index="111" unique_id=1804164547]
+[node name="Cube_112" parent="." index="113" unique_id=1025906130]
 material_override = SubResource("StandardMaterial3D_nothc")
 
-[node name="Cube_113" parent="." index="112" unique_id=393677107]
+[node name="Cube_113" parent="." index="114" unique_id=1516357655]
 material_override = SubResource("StandardMaterial3D_y38ou")
 
-[node name="Cube_114" parent="." index="113" unique_id=194152729]
+[node name="Cube_114" parent="." index="115" unique_id=206358534]
 material_override = SubResource("StandardMaterial3D_17o1m")
 
-[node name="Cube_115" parent="." index="114" unique_id=208346288]
+[node name="Cube_115" parent="." index="116" unique_id=241140612]
 material_override = SubResource("StandardMaterial3D_i6pba")
 
-[node name="Cube_116" parent="." index="115" unique_id=166915628]
+[node name="Cube_116" parent="." index="117" unique_id=508070291]
 material_override = SubResource("StandardMaterial3D_tdss3")
 
-[node name="Cube_117" parent="." index="116" unique_id=1172717714]
+[node name="Cube_117" parent="." index="118" unique_id=800321067]
 material_override = SubResource("StandardMaterial3D_v0j0w")
 
-[node name="Cube_118" parent="." index="117" unique_id=2047587671]
+[node name="Cube_118" parent="." index="119" unique_id=630580812]
 material_override = SubResource("StandardMaterial3D_gf0pb")
 
-[node name="Cube_119" parent="." index="118" unique_id=433878405]
+[node name="Cube_119" parent="." index="120" unique_id=1214216734]
 transform = Transform3D(6.6566987, 0, 0, 0, 5.5442257, 0, 0, 0, 0.05598062, -17.053799, 5.349634, -54.000984)
 material_override = SubResource("StandardMaterial3D_pqem1")
 
-[node name="Cube_120" parent="." index="119" unique_id=1589851387]
+[node name="Cube_120" parent="." index="121" unique_id=1801676236]
 material_override = SubResource("StandardMaterial3D_7fath")
 
-[node name="Cube_121" parent="." index="120" unique_id=1425086080]
+[node name="Cube_121" parent="." index="122" unique_id=228434245]
 material_override = SubResource("StandardMaterial3D_70qqy")
 
-[node name="Cube_122" parent="." index="121" unique_id=2017715887]
+[node name="Cube_122" parent="." index="123" unique_id=1859273081]
 material_override = SubResource("StandardMaterial3D_radbr")
 
-[node name="Cube_123" parent="." index="122" unique_id=134222180]
+[node name="Cube_123" parent="." index="124" unique_id=184140232]
 material_override = SubResource("StandardMaterial3D_5anv3")
 
-[node name="Cube_124" parent="." index="123" unique_id=1309254653]
+[node name="Cube_124" parent="." index="125" unique_id=1208910069]
 material_override = SubResource("StandardMaterial3D_50vex")
 
-[node name="Cube_125" parent="." index="124" unique_id=1296987834]
+[node name="Cube_125" parent="." index="126" unique_id=407011889]
 material_override = SubResource("StandardMaterial3D_bg0fe")
 
-[node name="Cube_126" parent="." index="125" unique_id=921965086]
+[node name="Cube_126" parent="." index="127" unique_id=1635892156]
 transform = Transform3D(7.046502, 0, 0, 0, 0.25925434, 0, 0, 0, 4.345332, -25.80264, 9.097446, 54.196888)
 material_override = SubResource("StandardMaterial3D_xso8a")
 
-[node name="Cube_127" parent="." index="126" unique_id=637586575]
+[node name="Cube_127" parent="." index="128" unique_id=324133267]
 transform = Transform3D(4.265745, 0, 0, 0, 0.25925434, 0, 0, 0, 4.282885, -5.0548277, 9.097446, 54.17212)
 material_override = SubResource("StandardMaterial3D_yje50")
 
-[node name="Cube_128" parent="." index="127" unique_id=1948430117]
+[node name="Cube_128" parent="." index="129" unique_id=628330153]
 material_override = SubResource("StandardMaterial3D_86alf")
 
-[node name="Cube_129" parent="." index="128" unique_id=1253343216]
+[node name="Cube_129" parent="." index="130" unique_id=2073514081]
 material_override = SubResource("StandardMaterial3D_1mur2")
 
-[node name="Cube_130" parent="." index="129" unique_id=1107844937]
+[node name="Cube_130" parent="." index="131" unique_id=782274305]
 material_override = SubResource("StandardMaterial3D_cmnrt")
 
-[node name="Cube_131" parent="." index="130" unique_id=1906315291]
+[node name="Cube_131" parent="." index="132" unique_id=1891782442]
 material_override = SubResource("StandardMaterial3D_0hd64")
 
-[node name="Cube_133" parent="." index="132" unique_id=2388654]
+[node name="Cube_133" parent="." index="134" unique_id=1710116484]
 material_override = SubResource("StandardMaterial3D_m0hxt")
 
-[node name="Cube_134" parent="." index="133" unique_id=221768600]
+[node name="Cube_134" parent="." index="135" unique_id=982032804]
 material_override = SubResource("StandardMaterial3D_s7qwr")
 
-[node name="Cube_135" parent="." index="134" unique_id=1679924574]
+[node name="Cube_135" parent="." index="136" unique_id=338285199]
 material_override = SubResource("StandardMaterial3D_p1pfg")
 
-[node name="Cube_136" parent="." index="135" unique_id=1788399689]
+[node name="Cube_136" parent="." index="137" unique_id=272544501]
 material_override = SubResource("StandardMaterial3D_dnbhr")
 
-[node name="Cube_137" parent="." index="136" unique_id=329387545]
+[node name="Cube_137" parent="." index="138" unique_id=1604157742]
 material_override = SubResource("StandardMaterial3D_t3yvh")
 
-[node name="Cube_138" parent="." index="137" unique_id=1248249208]
+[node name="Cube_138" parent="." index="139" unique_id=163942782]
 material_override = SubResource("StandardMaterial3D_he66b")
 
-[node name="Cube_139" parent="." index="138" unique_id=1461772895]
+[node name="Cube_139" parent="." index="140" unique_id=1703500364]
 material_override = SubResource("StandardMaterial3D_ehm83")
 
-[node name="Cube_140" parent="." index="139" unique_id=126587226]
+[node name="Cube_140" parent="." index="141" unique_id=1021672869]
 transform = Transform3D(0, 0, 0.05598062, 0, 4.408172, 0, -4.4390206, 0, 0, -39.62688, 4.930944, 46.019478)
 material_override = SubResource("StandardMaterial3D_1b2q7")
 
-[node name="Cube_141" parent="." index="140" unique_id=1344640357]
+[node name="Cube_141" parent="." index="142" unique_id=236469567]
 transform = Transform3D(0, 0, 0.05598062, 0, 4.4081717, 0, -4.0917144, 0, 0, -39.62688, 4.5893917, 54.548138)
 material_override = SubResource("StandardMaterial3D_3008s")
 
-[node name="Cube_142" parent="." index="141" unique_id=371731841]
+[node name="Cube_142" parent="." index="143" unique_id=686423351]
 transform = Transform3D(3.733705, 0, 0, 0, 4.274338, 0, 0, 0, 0.05598062, -36.4457, 4.691099, 58.410347)
 material_override = SubResource("StandardMaterial3D_3gmqf")
 
-[node name="Cube_144" parent="." index="143" unique_id=263064959]
+[node name="Cube_144" parent="." index="145" unique_id=205646408]
 transform = Transform3D(7.046502, 0, 0, 0, 0.07027028, 0, 0, 0, 4.345332, -25.808542, 8.788184, 54.18704)
 material_override = SubResource("StandardMaterial3D_rnspj")
 
-[node name="Cube_145" parent="." index="144" unique_id=1975674752]
+[node name="Cube_145" parent="." index="146" unique_id=2055954810]
 material_override = SubResource("StandardMaterial3D_bwjth")
 
-[node name="Cube_146" parent="." index="145" unique_id=1172543515]
+[node name="Cube_146" parent="." index="147" unique_id=1410077530]
 material_override = SubResource("StandardMaterial3D_jf4py")
 
-[node name="Cube_147" parent="." index="146" unique_id=586819931]
+[node name="Cube_147" parent="." index="148" unique_id=387120766]
 material_override = SubResource("StandardMaterial3D_1gwk4")
 
-[node name="Cube_148" parent="." index="147" unique_id=2133225881]
+[node name="Cube_148" parent="." index="149" unique_id=1006917257]
 material_override = SubResource("StandardMaterial3D_hfrmt")
 
-[node name="Cube_149" parent="." index="148" unique_id=1951853670]
+[node name="Cube_149" parent="." index="150" unique_id=1314986567]
 transform = Transform3D(6.5047984, 0, 0, 0, 3.3009055, 0, 0, 0, -0.03398173, -17.170034, 3.6935675, -54.105354)
 material_override = SubResource("StandardMaterial3D_dtjmi")
 
-[node name="Cube_152" parent="." index="149" unique_id=585327005]
+[node name="Cube_152" parent="." index="151" unique_id=188517854]
 material_override = SubResource("StandardMaterial3D_cs0t6")
 
-[node name="Cube_153" parent="." index="150" unique_id=240433566]
+[node name="Cube_153" parent="." index="152" unique_id=228088318]
 material_override = SubResource("StandardMaterial3D_u022r")
 
-[node name="Cube_157" parent="." index="151" unique_id=1540500125]
+[node name="Cube_157" parent="." index="153" unique_id=1392108659]
 transform = Transform3D(0, 0, 0.057647742, 0, 4.2562265, 0, 4.3426685, 0, 0, -9.253836, 4.6344376, 54.155544)
 material_override = SubResource("StandardMaterial3D_lb22c")
 
-[node name="Cube_158" parent="." index="152" unique_id=827589638]
+[node name="Cube_158" parent="." index="154" unique_id=1481112065]
 material_override = SubResource("StandardMaterial3D_xxonp")
 
-[node name="Cube_159" parent="." index="153" unique_id=139974039]
+[node name="Cube_159" parent="." index="155" unique_id=715945374]
 material_override = SubResource("StandardMaterial3D_t2chl")
 
-[node name="Cube_160" parent="." index="154" unique_id=638782634]
+[node name="Cube_160" parent="." index="156" unique_id=582254614]
 material_override = SubResource("StandardMaterial3D_xsmbo")
 
-[node name="Cube_161" parent="." index="155" unique_id=2026419171]
+[node name="Cube_161" parent="." index="157" unique_id=1566344275]
 material_override = SubResource("StandardMaterial3D_b5m27")
 
-[node name="Cube_162" parent="." index="156" unique_id=1468494670]
+[node name="Cube_162" parent="." index="158" unique_id=404841905]
 material_override = SubResource("StandardMaterial3D_xmxnu")
 
-[node name="Cube_163" parent="." index="157" unique_id=518677301]
+[node name="Cube_163" parent="." index="159" unique_id=1393578597]
 material_override = SubResource("StandardMaterial3D_a0lc3")
 
-[node name="Cube_164" parent="." index="158" unique_id=206787594]
+[node name="Cube_164" parent="." index="160" unique_id=933428860]
 material_override = SubResource("StandardMaterial3D_fxu0f")
 
-[node name="Cube_165" parent="." index="159" unique_id=1158710411]
+[node name="Cube_165" parent="." index="161" unique_id=1827912169]
 material_override = SubResource("StandardMaterial3D_bq0my")
 
-[node name="Cube_166" parent="." index="160" unique_id=759374849]
+[node name="Cube_166" parent="." index="162" unique_id=111946298]
 material_override = SubResource("StandardMaterial3D_jiqq3")
 
-[node name="Cube_167" parent="." index="161" unique_id=812803400]
+[node name="Cube_167" parent="." index="163" unique_id=482444856]
 transform = Transform3D(4.9649825, 0, 0, 0, 0.48373818, 0, 0, 0, 3.3487635, 22.811878, -0.004709363, 15.312611)
 material_override = SubResource("StandardMaterial3D_b0e2h")
 
-[node name="Cube_168" parent="." index="162" unique_id=2031084272]
+[node name="Cube_168" parent="." index="164" unique_id=194309449]
 material_override = SubResource("StandardMaterial3D_4dugh")
 
-[node name="Cube_169" parent="." index="163" unique_id=1490409338]
+[node name="Cube_169" parent="." index="165" unique_id=979966669]
 material_override = SubResource("StandardMaterial3D_iowok")
 
-[node name="Cube_170" parent="." index="164" unique_id=448478577]
+[node name="Cube_170" parent="." index="166" unique_id=281625138]
 material_override = SubResource("StandardMaterial3D_jwxst")
 
-[node name="Cube_171" parent="." index="165" unique_id=926944107]
+[node name="Cube_171" parent="." index="167" unique_id=1325431301]
 material_override = SubResource("StandardMaterial3D_u24dl")
 
-[node name="Cube_173" parent="." index="167" unique_id=641139884]
+[node name="Cube_173" parent="." index="169" unique_id=1282310661]
 material_override = SubResource("StandardMaterial3D_vtc18")
 
-[node name="Cube_174" parent="." index="168" unique_id=1384030567]
+[node name="Cube_174" parent="." index="170" unique_id=1905145536]
 material_override = SubResource("StandardMaterial3D_51aa6")
 
-[node name="Cube_177" parent="." index="169" unique_id=1565422257]
+[node name="Cube_177" parent="." index="171" unique_id=1857223072]
 transform = Transform3D(2.397658, 0, 0, 0, 0.48501995, 0, 0, 0, 5.397029, 32.047157, 11.364166, 1.0177867)
 material_override = SubResource("StandardMaterial3D_0i4oc")
 
-[node name="Cube_178" parent="." index="170" unique_id=1532749217]
+[node name="Cube_178" parent="." index="172" unique_id=1071139983]
 transform = Transform3D(5.6430817, 0, 0, 0, 0.48501995, 0, 0, 0, 8.371743, 8.624287, 11.184089, 20.586027)
 
-[node name="Cube_179" parent="." index="171" unique_id=1368449099]
+[node name="Cube_179" parent="." index="173" unique_id=1467505955]
 transform = Transform3D(-6.7686515, 0, 0, 0, 0.48501995, 0, 0, 0, 11.781694, -16.652683, 11.222545, -54.001858)
 material_override = SubResource("StandardMaterial3D_xe5cu")
 
-[node name="Cube_180" parent="." index="172" unique_id=972798215]
+[node name="Cube_180" parent="." index="174" unique_id=776508965]
 transform = Transform3D(-6.7686515, 0, 0, 0, 0.48501995, 0, 0, 0, 11.781694, -30.195763, 11.222545, -54.011707)
 material_override = SubResource("StandardMaterial3D_kpjai")
 
-[node name="Cube_181" parent="." index="173" unique_id=1904302802]
+[node name="Cube_181" parent="." index="175" unique_id=1751019522]
 transform = Transform3D(33.005733, 0, 0, 0, 0.48501995, 0, 0, 0, 10.663626, -3.9006023, 11.234289, -31.551754)
 material_override = SubResource("StandardMaterial3D_rmg1x")
 
-[node name="Cube_187" parent="." index="178" unique_id=1384038715]
+[node name="Cube_187" parent="." index="180" unique_id=273899778]
 material_override = SubResource("StandardMaterial3D_4jl4a")
 
-[node name="Cube_189" parent="." index="179" unique_id=1634519102]
+[node name="Cube_189" parent="." index="181" unique_id=934334822]
 material_override = SubResource("StandardMaterial3D_t5gyy")
 
-[node name="Cube_192" parent="." index="182" unique_id=969228202]
+[node name="Cube_192" parent="." index="184" unique_id=524205642]
 material_override = SubResource("StandardMaterial3D_dif2g")
 
-[node name="Cube_193" parent="." index="183" unique_id=1760324352]
+[node name="Cube_193" parent="." index="185" unique_id=2046440070]
 material_override = SubResource("StandardMaterial3D_s05w8")
 
-[node name="Cube_194" parent="." index="184" unique_id=471883229]
+[node name="Cube_194" parent="." index="186" unique_id=653459704]
 material_override = SubResource("StandardMaterial3D_pjqxt")
 
-[node name="Cube_195" parent="." index="185" unique_id=2063963418]
+[node name="Cube_195" parent="." index="187" unique_id=274681392]
 material_override = SubResource("StandardMaterial3D_inw55")
 
-[node name="Cube_196" parent="." index="186" unique_id=1779188989]
+[node name="Cube_196" parent="." index="188" unique_id=1057011275]
 material_override = SubResource("StandardMaterial3D_pjrb6")
 
-[node name="Cube_197" parent="." index="187" unique_id=433902794]
+[node name="Cube_197" parent="." index="189" unique_id=1709868510]
 material_override = SubResource("StandardMaterial3D_ervfu")
 
-[node name="Cube_198" parent="." index="188" unique_id=1360415844]
+[node name="Cube_198" parent="." index="190" unique_id=685758103]
 material_override = SubResource("StandardMaterial3D_03l0e")
 
-[node name="Cube_199" parent="." index="189" unique_id=1700082726]
+[node name="Cube_199" parent="." index="191" unique_id=1416315593]
 material_override = SubResource("StandardMaterial3D_u1s48")
 
-[node name="Cube_200" parent="." index="190" unique_id=524468329]
+[node name="Cube_200" parent="." index="192" unique_id=1814023875]
 material_override = SubResource("StandardMaterial3D_angug")
 
-[node name="Cube_201" parent="." index="191" unique_id=267350904]
+[node name="Cube_201" parent="." index="193" unique_id=948471618]
 material_override = SubResource("StandardMaterial3D_soqia")
 
-[node name="Cube_202" parent="." index="192" unique_id=636695717]
+[node name="Cube_202" parent="." index="194" unique_id=1309976703]
 material_override = SubResource("StandardMaterial3D_7w4jc")
 
-[node name="Cube_203" parent="." index="193" unique_id=1870686005]
+[node name="Cube_203" parent="." index="195" unique_id=1625978123]
 transform = Transform3D(2.0948515, 0, 0, 0, 0.011663796, 0, 0, 0, 0.738962, 15.925714, 0.46775526, 12.652928)
 material_override = SubResource("StandardMaterial3D_exbdo")
 
-[node name="Cube_204" parent="." index="194" unique_id=1178509144]
+[node name="Cube_204" parent="." index="196" unique_id=779386108]
 material_override = SubResource("StandardMaterial3D_l1prf")
 
-[node name="Cube_205" parent="." index="195" unique_id=1636880660]
+[node name="Cube_205" parent="." index="197" unique_id=1070409564]
 material_override = SubResource("StandardMaterial3D_jbd16")
 
-[node name="Cube_206" parent="." index="196" unique_id=2143553870]
+[node name="Cube_206" parent="." index="198" unique_id=63384358]
 material_override = SubResource("StandardMaterial3D_jbd16")
 
-[node name="Cube_207" parent="." index="197" unique_id=1975559101]
+[node name="Cube_207" parent="." index="199" unique_id=1332180662]
 material_override = SubResource("StandardMaterial3D_53q0u")
 
-[node name="Cube_208" parent="." index="198" unique_id=1580244726]
+[node name="Cube_208" parent="." index="200" unique_id=1829307979]
 material_override = SubResource("StandardMaterial3D_xwkvk")
 
-[node name="Cube_209" parent="." index="199" unique_id=828698242]
+[node name="Cube_209" parent="." index="201" unique_id=538004626]
 material_override = SubResource("StandardMaterial3D_67ri8")
 
-[node name="Cube_210" parent="." index="200" unique_id=1129049077]
+[node name="Cube_210" parent="." index="202" unique_id=317651640]
 material_override = SubResource("StandardMaterial3D_d714w")
 
-[node name="Cube_211" parent="." index="201" unique_id=1056375841]
+[node name="Cube_211" parent="." index="203" unique_id=68440759]
 material_override = SubResource("StandardMaterial3D_kfbq2")
 
-[node name="Cube_212" parent="." index="202" unique_id=1730000391]
+[node name="Cube_212" parent="." index="204" unique_id=960585696]
 material_override = SubResource("StandardMaterial3D_3wy1v")
 
-[node name="Cube_213" parent="." index="203" unique_id=1226040231]
+[node name="Cube_213" parent="." index="205" unique_id=1768865948]
 material_override = SubResource("StandardMaterial3D_c651c")
 
-[node name="Cube_214" parent="." index="204" unique_id=919283926]
+[node name="Cube_214" parent="." index="206" unique_id=706238706]
 material_override = SubResource("StandardMaterial3D_grrlh")
 
-[node name="Cube_215" parent="." index="205" unique_id=1243466486]
+[node name="Cube_215" parent="." index="207" unique_id=333263192]
 material_override = SubResource("StandardMaterial3D_bsumw")
 
-[node name="Cube_216" parent="." index="206" unique_id=765256354]
+[node name="Cube_216" parent="." index="208" unique_id=830391182]
 material_override = SubResource("StandardMaterial3D_bsumw")
 
-[node name="Cube_217" parent="." index="207" unique_id=861259690]
+[node name="Cube_217" parent="." index="209" unique_id=474389266]
 material_override = SubResource("StandardMaterial3D_bsumw")
 
-[node name="Cube_218" parent="." index="208" unique_id=1149272357]
+[node name="Cube_218" parent="." index="210" unique_id=867635097]
 material_override = SubResource("StandardMaterial3D_bsumw")
 
-[node name="Cube_219" parent="." index="209" unique_id=759689745]
+[node name="Cube_219" parent="." index="211" unique_id=1678555865]
 material_override = SubResource("StandardMaterial3D_0bhr0")
 
-[node name="Cube_220" parent="." index="210" unique_id=1504402844]
+[node name="Cube_220" parent="." index="212" unique_id=1711298132]
 material_override = SubResource("StandardMaterial3D_qanbm")
 
-[node name="Cube_221" parent="." index="211" unique_id=192312655]
+[node name="Cube_221" parent="." index="213" unique_id=949401429]
 material_override = SubResource("StandardMaterial3D_ojd6d")
 
-[node name="Cube_222" parent="." index="212" unique_id=959894538]
+[node name="Cube_222" parent="." index="214" unique_id=169385620]
 material_override = SubResource("StandardMaterial3D_gkxmu")
 
-[node name="Cube_223" parent="." index="213" unique_id=106205899]
+[node name="Cube_223" parent="." index="215" unique_id=981552075]
 material_override = SubResource("StandardMaterial3D_3ryps")
 
-[node name="Cube_224" parent="." index="214" unique_id=29719924]
+[node name="Cube_224" parent="." index="216" unique_id=945764081]
 material_override = SubResource("StandardMaterial3D_t0fq8")
 
-[node name="Cube_225" parent="." index="215" unique_id=164550661]
+[node name="Cube_225" parent="." index="217" unique_id=755204650]
 material_override = SubResource("StandardMaterial3D_s08lo")
 
-[node name="Cube_226" parent="." index="216" unique_id=176823924]
+[node name="Cube_226" parent="." index="218" unique_id=1794219604]
 material_override = SubResource("StandardMaterial3D_5qtyo")
 
-[node name="Cube_227" parent="." index="217" unique_id=181792593]
+[node name="Cube_227" parent="." index="219" unique_id=1251047389]
 material_override = SubResource("StandardMaterial3D_x22k7")
 
-[node name="Cube_228" parent="." index="218" unique_id=1719722401]
+[node name="Cube_228" parent="." index="220" unique_id=81142492]
 material_override = SubResource("StandardMaterial3D_1xjev")
 
-[node name="Cube_229" parent="." index="219" unique_id=981728203]
+[node name="Cube_229" parent="." index="221" unique_id=1426032348]
 material_override = SubResource("StandardMaterial3D_6ejdb")
 
-[node name="Cube_230" parent="." index="220" unique_id=192105557]
+[node name="Cube_230" parent="." index="222" unique_id=1650219793]
 material_override = SubResource("StandardMaterial3D_h3caw")
 
-[node name="Cube_231" parent="." index="221" unique_id=892620478]
+[node name="Cube_231" parent="." index="223" unique_id=1078528492]
 material_override = SubResource("StandardMaterial3D_hjawq")
 
-[node name="Cube_232" parent="." index="222" unique_id=1575335634]
+[node name="Cube_232" parent="." index="224" unique_id=595358155]
 material_override = SubResource("StandardMaterial3D_kln6j")
 
-[node name="Cube_233" parent="." index="223" unique_id=1418728117]
+[node name="Cube_233" parent="." index="225" unique_id=26797735]
 material_override = SubResource("StandardMaterial3D_7lbvq")
 
-[node name="Cube_234" parent="." index="224" unique_id=224362277]
+[node name="Cube_234" parent="." index="226" unique_id=96824180]
 material_override = SubResource("StandardMaterial3D_7c1nf")
 
-[node name="Cube_235" parent="." index="225" unique_id=623988582]
+[node name="Cube_235" parent="." index="227" unique_id=291611345]
 material_override = SubResource("StandardMaterial3D_8xxlv")
 
-[node name="Cube_236" parent="." index="226" unique_id=1575983366]
+[node name="Cube_236" parent="." index="228" unique_id=944837108]
 material_override = SubResource("StandardMaterial3D_hk74f")
 
-[node name="Cube_237" parent="." index="227" unique_id=1607499656]
+[node name="Cube_237" parent="." index="229" unique_id=585466632]
 material_override = SubResource("StandardMaterial3D_opj20")
 
-[node name="Cube_238" parent="." index="228" unique_id=495036465]
+[node name="Cube_238" parent="." index="230" unique_id=1846547289]
 material_override = SubResource("StandardMaterial3D_mwvgc")
 
-[node name="Cube_239" parent="." index="229" unique_id=467414988]
+[node name="Cube_239" parent="." index="231" unique_id=53100795]
 material_override = SubResource("StandardMaterial3D_27325")
 
-[node name="Cube_240" parent="." index="230" unique_id=169409220]
+[node name="Cube_240" parent="." index="232" unique_id=219863462]
 material_override = SubResource("StandardMaterial3D_8usau")
 
-[node name="Cube_241" parent="." index="231" unique_id=663118397]
+[node name="Cube_241" parent="." index="233" unique_id=1827563811]
 material_override = SubResource("StandardMaterial3D_xb33x")
 
-[node name="Cube_242" parent="." index="232" unique_id=615612039]
+[node name="Cube_242" parent="." index="234" unique_id=1926216161]
 material_override = SubResource("StandardMaterial3D_exjmt")
 
-[node name="Cube_243" parent="." index="233" unique_id=204923976]
+[node name="Cube_243" parent="." index="235" unique_id=936616770]
 material_override = SubResource("StandardMaterial3D_uu2gl")
 
-[node name="Cube_244" parent="." index="234" unique_id=945693920]
+[node name="Cube_244" parent="." index="236" unique_id=624917517]
 material_override = SubResource("StandardMaterial3D_vqrip")
 
-[node name="Cube_245" parent="." index="235" unique_id=1548958925]
+[node name="Cube_245" parent="." index="237" unique_id=1069985663]
 material_override = SubResource("StandardMaterial3D_kbkdq")
 
-[node name="Cube_246" parent="." index="236" unique_id=1375304160]
+[node name="Cube_246" parent="." index="238" unique_id=512923676]
 material_override = SubResource("StandardMaterial3D_gingm")
 
-[node name="Cube_247" parent="." index="237" unique_id=1330066963]
+[node name="Cube_247" parent="." index="239" unique_id=665283522]
 material_override = SubResource("StandardMaterial3D_de5gp")
 
-[node name="Cube_248" parent="." index="238" unique_id=1827870997]
+[node name="Cube_248" parent="." index="240" unique_id=1996195330]
 material_override = SubResource("StandardMaterial3D_njxm4")
 
-[node name="Cube_249" parent="." index="239" unique_id=1242228016]
+[node name="Cube_249" parent="." index="241" unique_id=1133162684]
 material_override = SubResource("StandardMaterial3D_lq6el")
 
-[node name="Cube_250" parent="." index="240" unique_id=121376041]
+[node name="Cube_250" parent="." index="242" unique_id=1574001167]
 material_override = SubResource("StandardMaterial3D_4jfrh")
 
-[node name="Cube_251" parent="." index="241" unique_id=108453912]
+[node name="Cube_251" parent="." index="243" unique_id=74208027]
 material_override = SubResource("StandardMaterial3D_3gk8d")
 
-[node name="Cube_252" parent="." index="242" unique_id=715128780]
+[node name="Cube_252" parent="." index="244" unique_id=303044361]
 transform = Transform3D(11.491686, 0, 0, 0, 0.48501995, 0, 0, 0, 5.9405775, -16.9071, 11.222545, -14.891824)
 material_override = SubResource("StandardMaterial3D_yxw6e")
 
-[node name="Cube_253" parent="." index="243" unique_id=536769060]
+[node name="Cube_253" parent="." index="245" unique_id=332321758]
 material_override = SubResource("StandardMaterial3D_85a2k")
 
-[node name="Cube_254" parent="." index="244" unique_id=1564207966]
+[node name="Cube_254" parent="." index="246" unique_id=33949139]
 material_override = SubResource("StandardMaterial3D_x811p")
 
-[node name="Cube_255" parent="." index="245" unique_id=763418626]
+[node name="Cube_255" parent="." index="247" unique_id=637987156]
 material_override = SubResource("StandardMaterial3D_kyd7c")
 
-[node name="Cube_256" parent="." index="246" unique_id=1119625375]
+[node name="Cube_256" parent="." index="248" unique_id=217246886]
 material_override = SubResource("StandardMaterial3D_rcxcj")
 
-[node name="Cube_257" parent="." index="247" unique_id=850087903]
+[node name="Cube_257" parent="." index="249" unique_id=477125081]
 material_override = SubResource("StandardMaterial3D_t0bdd")
 
-[node name="Cube_258" parent="." index="248" unique_id=1287670610]
+[node name="Cube_258" parent="." index="250" unique_id=29745928]
 transform = Transform3D(2.1040778, 0, 0, 0, -0.082923144, 0, 0, 0, 0.74231875, -36.067963, 11.698264, 1.0461056)
 material_override = SubResource("StandardMaterial3D_gwlj8")
 
-[node name="Cube_259" parent="." index="249" unique_id=1117992822]
+[node name="Cube_259" parent="." index="251" unique_id=501622127]
 material_override = SubResource("StandardMaterial3D_owopr")
 
-[node name="Cube_260" parent="." index="250" unique_id=568614971]
+[node name="Cube_260" parent="." index="252" unique_id=966004033]
 material_override = SubResource("StandardMaterial3D_3j3c4")
 
-[node name="Cube_261" parent="." index="251" unique_id=1120116720]
+[node name="Cube_261" parent="." index="253" unique_id=1158722364]
 material_override = SubResource("StandardMaterial3D_rn8pc")
 
-[node name="Cube_262" parent="." index="252" unique_id=421325254]
+[node name="Cube_262" parent="." index="254" unique_id=61180762]
 material_override = SubResource("StandardMaterial3D_ukaj6")
 
-[node name="Cube_263" parent="." index="253" unique_id=1463267266]
+[node name="Cube_263" parent="." index="255" unique_id=593829068]
 material_override = SubResource("StandardMaterial3D_cdldn")
 
-[node name="Cube_264" parent="." index="254" unique_id=1167130239]
+[node name="Cube_264" parent="." index="256" unique_id=1283711942]
 material_override = SubResource("StandardMaterial3D_26odi")
 
-[node name="Cube_265" parent="." index="255" unique_id=1089820269]
+[node name="Cube_265" parent="." index="257" unique_id=1142394085]
 material_override = SubResource("StandardMaterial3D_fgovh")
 
-[node name="Cube_266" parent="." index="256" unique_id=1023644642]
+[node name="Cube_266" parent="." index="258" unique_id=776917822]
 material_override = SubResource("StandardMaterial3D_6dnun")
 
-[node name="Cube_270" parent="." index="260" unique_id=793113195]
+[node name="Cube_270" parent="." index="262" unique_id=772427714]
 material_override = SubResource("StandardMaterial3D_iyoef")
 
-[node name="Cube_271" parent="." index="261" unique_id=80801972]
+[node name="Cube_271" parent="." index="263" unique_id=897256907]
 material_override = SubResource("StandardMaterial3D_hcndk")
 
-[node name="Cube_272" parent="." index="262" unique_id=357323760]
+[node name="Cube_272" parent="." index="264" unique_id=1886379660]
 material_override = SubResource("StandardMaterial3D_ypg0u")
 
-[node name="Cube_273" parent="." index="263" unique_id=1231555154]
+[node name="Cube_273" parent="." index="265" unique_id=709632137]
 material_override = SubResource("StandardMaterial3D_mja3w")
 
-[node name="Cube_274" parent="." index="264" unique_id=1422490145]
+[node name="Cube_274" parent="." index="266" unique_id=1496500219]
 transform = Transform3D(5.292535, 0, 0, 0, 0.24543963, 0, 0, 0, 2.940117, 23.810543, 10.560216, 8.895829)
 material_override = SubResource("StandardMaterial3D_0tc2c")
 
-[node name="Cube_275" parent="." index="265" unique_id=1053032654]
+[node name="Cube_275" parent="." index="267" unique_id=1205373806]
 material_override = SubResource("StandardMaterial3D_31onf")
 
-[node name="Cube_276" parent="." index="266" unique_id=1298112299]
+[node name="Cube_276" parent="." index="268" unique_id=157447900]
 material_override = SubResource("StandardMaterial3D_nr2re")
 
-[node name="Cube_277" parent="." index="267" unique_id=836466968]
+[node name="Cube_277" parent="." index="269" unique_id=49288391]
 material_override = SubResource("StandardMaterial3D_8q0yq")
 
-[node name="Cube_278" parent="." index="268" unique_id=1357403537]
+[node name="Cube_278" parent="." index="270" unique_id=1866741037]
 material_override = SubResource("StandardMaterial3D_vnis2")
 
-[node name="Cube_279" parent="." index="269" unique_id=850544308]
+[node name="Cube_279" parent="." index="271" unique_id=1714841240]
 material_override = SubResource("StandardMaterial3D_w00n0")
 
-[node name="Cube_280" parent="." index="270" unique_id=960367365]
+[node name="Cube_280" parent="." index="272" unique_id=1415257282]
 material_override = SubResource("StandardMaterial3D_bdh8l")
 
-[node name="Cube_281" parent="." index="271" unique_id=2143165545]
+[node name="Cube_281" parent="." index="273" unique_id=1325944981]
 material_override = SubResource("StandardMaterial3D_bffte")
 
-[node name="Cube_282" parent="." index="272" unique_id=863442715]
+[node name="Cube_282" parent="." index="274" unique_id=529877169]
 material_override = SubResource("StandardMaterial3D_2d7g2")
 
-[node name="Cube_283" parent="." index="273" unique_id=1415299800]
+[node name="Cube_283" parent="." index="275" unique_id=1573329681]
 transform = Transform3D(0, 0, 2.5293088, 0, -0.070817076, 0, -0.740687, 0, 0, 14.806263, 11.013552, -5.6494827)
 material_override = SubResource("StandardMaterial3D_s1brf")
 
-[node name="Cube_284" parent="." index="274" unique_id=202263333]
+[node name="Cube_284" parent="." index="276" unique_id=1470524842]
 material_override = SubResource("StandardMaterial3D_suee7")
 
-[node name="Cube_285" parent="." index="275" unique_id=1909577321]
+[node name="Cube_285" parent="." index="277" unique_id=713863203]
 material_override = SubResource("StandardMaterial3D_8lk82")
 
-[node name="Cylinder_001" parent="." index="277" unique_id=1798645991]
+[node name="Cylinder_001" parent="." index="279" unique_id=225218427]
 material_override = SubResource("StandardMaterial3D_m7bi4")
 
-[node name="Cylinder_002" parent="." index="278" unique_id=1298963977]
+[node name="Cylinder_002" parent="." index="280" unique_id=791569798]
 material_override = SubResource("StandardMaterial3D_j0eu7")
 
-[node name="Cylinder_003" parent="." index="279" unique_id=601600771]
+[node name="Cylinder_003" parent="." index="281" unique_id=1017804649]
 material_override = SubResource("StandardMaterial3D_najsn")
 
-[node name="Cylinder_004" parent="." index="280" unique_id=1876160481]
+[node name="Cylinder_004" parent="." index="282" unique_id=1564951134]
 material_override = SubResource("StandardMaterial3D_aenoj")
 
-[node name="Cylinder_005" parent="." index="281" unique_id=2952128]
+[node name="Cylinder_005" parent="." index="283" unique_id=1125303324]
 material_override = SubResource("StandardMaterial3D_q6fs7")
 
-[node name="Cylinder_006" parent="." index="282" unique_id=8233540]
+[node name="Cylinder_006" parent="." index="284" unique_id=1187148928]
 material_override = SubResource("StandardMaterial3D_2q2am")
 
-[node name="Cylinder_007" parent="." index="283" unique_id=1855596028]
+[node name="Cylinder_007" parent="." index="285" unique_id=346981794]
 material_override = SubResource("StandardMaterial3D_e8alw")
 
-[node name="Cylinder_008" parent="." index="284" unique_id=128000650]
+[node name="Cylinder_008" parent="." index="286" unique_id=1615037211]
 material_override = SubResource("StandardMaterial3D_5jqc5")
 
-[node name="Cylinder_009" parent="." index="285" unique_id=837517716]
+[node name="Cylinder_009" parent="." index="287" unique_id=1690858717]
 material_override = SubResource("StandardMaterial3D_htsmb")
 
-[node name="Cylinder_010" parent="." index="286" unique_id=690478144]
+[node name="Cylinder_010" parent="." index="288" unique_id=813534794]
 material_override = SubResource("StandardMaterial3D_3gacc")
 
-[node name="Cylinder_011" parent="." index="287" unique_id=514553360]
+[node name="Cylinder_011" parent="." index="289" unique_id=226105740]
 material_override = SubResource("StandardMaterial3D_mtjvh")
 
-[node name="Cylinder_012" parent="." index="288" unique_id=664893853]
+[node name="Cylinder_012" parent="." index="290" unique_id=1456227892]
 material_override = SubResource("StandardMaterial3D_fhf0u")
 
-[node name="Cylinder_013" parent="." index="289" unique_id=451571094]
+[node name="Cylinder_013" parent="." index="291" unique_id=1850332376]
 material_override = SubResource("StandardMaterial3D_hppsv")
 
-[node name="Cylinder_014" parent="." index="290" unique_id=1745376771]
+[node name="Cylinder_014" parent="." index="292" unique_id=1841665733]
 material_override = SubResource("StandardMaterial3D_qnr0f")
 
-[node name="Cylinder_015" parent="." index="291" unique_id=560732821]
+[node name="Cylinder_015" parent="." index="293" unique_id=1208119936]
 material_override = SubResource("StandardMaterial3D_km1nt")
 
-[node name="Cylinder_016" parent="." index="292" unique_id=821111013]
+[node name="Cylinder_016" parent="." index="294" unique_id=491908889]
 material_override = SubResource("StandardMaterial3D_sq6vl")
 
-[node name="Cylinder_017" parent="." index="293" unique_id=852367477]
+[node name="Cylinder_017" parent="." index="295" unique_id=1239681620]
 material_override = SubResource("StandardMaterial3D_6gwam")
 
-[node name="Cylinder_018" parent="." index="294" unique_id=734142837]
+[node name="Cylinder_018" parent="." index="296" unique_id=771365416]
 material_override = SubResource("StandardMaterial3D_e4sck")
 
-[node name="Cylinder_019" parent="." index="295" unique_id=199457324]
+[node name="Cylinder_019" parent="." index="297" unique_id=1281806981]
 material_override = SubResource("StandardMaterial3D_wjkou")
 
-[node name="Cylinder_020" parent="." index="296" unique_id=813234248]
+[node name="Cylinder_020" parent="." index="298" unique_id=1483856874]
 material_override = SubResource("StandardMaterial3D_p3wlv")
 
-[node name="Cylinder_021" parent="." index="297" unique_id=783242312]
+[node name="Cylinder_021" parent="." index="299" unique_id=323136835]
 material_override = SubResource("StandardMaterial3D_nnmsf")
 
-[node name="Cylinder_022" parent="." index="298" unique_id=1253850404]
+[node name="Cylinder_022" parent="." index="300" unique_id=53095848]
 material_override = SubResource("StandardMaterial3D_jjgsb")
 
-[node name="Cylinder_023" parent="." index="299" unique_id=712531242]
+[node name="Cylinder_023" parent="." index="301" unique_id=424144131]
 material_override = SubResource("StandardMaterial3D_oq7g7")
 
-[node name="Cylinder_024" parent="." index="300" unique_id=398776066]
+[node name="Cylinder_024" parent="." index="302" unique_id=4750247]
 material_override = SubResource("StandardMaterial3D_6oauy")
 
-[node name="Cylinder_025" parent="." index="301" unique_id=848677305]
+[node name="Cylinder_025" parent="." index="303" unique_id=498293474]
 material_override = SubResource("StandardMaterial3D_a317p")
 
-[node name="Cylinder_026" parent="." index="302" unique_id=1536334777]
+[node name="Cylinder_026" parent="." index="304" unique_id=43116857]
 material_override = SubResource("StandardMaterial3D_ibs26")
 
-[node name="Cylinder_027" parent="." index="303" unique_id=296380563]
+[node name="Cylinder_027" parent="." index="305" unique_id=518398753]
 material_override = SubResource("StandardMaterial3D_oxvkq")
 
-[node name="Cylinder_028" parent="." index="304" unique_id=1996758915]
+[node name="Cylinder_028" parent="." index="306" unique_id=1375854718]
 material_override = SubResource("StandardMaterial3D_dl3gh")
 
-[node name="Cylinder_029" parent="." index="305" unique_id=861673244]
+[node name="Cylinder_029" parent="." index="307" unique_id=1039876486]
 material_override = SubResource("StandardMaterial3D_msdjw")
 
-[node name="Cylinder_030" parent="." index="306" unique_id=1156152134]
+[node name="Cylinder_030" parent="." index="308" unique_id=1400075566]
 material_override = SubResource("StandardMaterial3D_2e87a")
 
-[node name="Cylinder_032" parent="." index="307" unique_id=228681297]
+[node name="Cylinder_032" parent="." index="309" unique_id=493397613]
 material_override = SubResource("StandardMaterial3D_1wcla")
 
-[node name="Cylinder_033" parent="." index="308" unique_id=596830374]
+[node name="Cylinder_033" parent="." index="310" unique_id=184523303]
 material_override = SubResource("StandardMaterial3D_n0kq6")
 
-[node name="Cylinder_034" parent="." index="309" unique_id=1131973245]
+[node name="Cylinder_034" parent="." index="311" unique_id=135058600]
 material_override = SubResource("StandardMaterial3D_u30yg")
 
-[node name="Cylinder_035" parent="." index="310" unique_id=658266651]
+[node name="Cylinder_035" parent="." index="312" unique_id=769342636]
 material_override = SubResource("StandardMaterial3D_p5a8k")
 
-[node name="Cylinder_036" parent="." index="311" unique_id=1972221261]
+[node name="Cylinder_036" parent="." index="313" unique_id=242909827]
 material_override = SubResource("StandardMaterial3D_7ny2k")
 
-[node name="Cylinder_037" parent="." index="312" unique_id=1808983990]
+[node name="Cylinder_037" parent="." index="314" unique_id=690580110]
 material_override = SubResource("StandardMaterial3D_we5kh")
 
-[node name="Icosphere" parent="." index="313" unique_id=765727924]
+[node name="Icosphere" parent="." index="315" unique_id=1149662622]
 material_override = SubResource("StandardMaterial3D_dx7p2")
 
-[node name="Icosphere_001" parent="." index="314" unique_id=661409104]
+[node name="Icosphere_001" parent="." index="316" unique_id=901708621]
 material_override = SubResource("StandardMaterial3D_nttvl")
 
-[node name="Icosphere_002" parent="." index="315" unique_id=1296153611]
+[node name="Icosphere_002" parent="." index="317" unique_id=1187911860]
 material_override = SubResource("StandardMaterial3D_h2o2q")
 
-[node name="Icosphere_003" parent="." index="316" unique_id=1454561154]
+[node name="Icosphere_003" parent="." index="318" unique_id=463071311]
 material_override = SubResource("StandardMaterial3D_cmebf")
 
-[node name="Icosphere_004" parent="." index="317" unique_id=1982585848]
+[node name="Icosphere_004" parent="." index="319" unique_id=138784421]
 material_override = SubResource("StandardMaterial3D_yuwf0")
 
-[node name="Sphere" parent="." index="318" unique_id=2132820606]
+[node name="Sphere" parent="." index="320" unique_id=37035222]
 material_override = SubResource("StandardMaterial3D_lavea")
 
-[node name="Sphere_001" parent="." index="319" unique_id=1754508488]
+[node name="Sphere_001" parent="." index="321" unique_id=1622483891]
 transform = Transform3D(0.90878254, 0, 0, 0, 1, 0, 0, 0, 0.92674506, -50.483086, 10.769449, -6.742202)
 material_override = SubResource("StandardMaterial3D_7e2m5")
 
-[node name="Sphere_003" parent="." index="321" unique_id=992889956]
+[node name="Sphere_003" parent="." index="323" unique_id=789131003]
 material_override = SubResource("StandardMaterial3D_6xule")
 
-[node name="Sphere_004" parent="." index="322" unique_id=998937603]
+[node name="Sphere_004" parent="." index="324" unique_id=913266146]
 material_override = SubResource("StandardMaterial3D_b1hmn")
 
-[node name="Sphere_005" parent="." index="323" unique_id=1297701355]
+[node name="Sphere_005" parent="." index="325" unique_id=16927842]
 transform = Transform3D(0.90878254, 0, 0, 0, 1, 0, 0, 0, 0.92674506, 1.5689831, 10.767099, -6.742202)
 material_override = SubResource("StandardMaterial3D_ehblx")
 
-[node name="Sphere_006" parent="." index="324" unique_id=1017872152]
+[node name="Sphere_006" parent="." index="326" unique_id=300296036]
 material_override = SubResource("StandardMaterial3D_4ag4x")
 
-[node name="Sphere_007" parent="." index="325" unique_id=958263954]
+[node name="Sphere_007" parent="." index="327" unique_id=1488529490]
 material_override = SubResource("StandardMaterial3D_h7tr1")
 
-[node name="Sphere_008" parent="." index="326" unique_id=1521944577]
+[node name="Sphere_008" parent="." index="328" unique_id=223812751]
 material_override = SubResource("StandardMaterial3D_d8i7g")
 
-[node name="Sphere_009" parent="." index="327" unique_id=244376995]
+[node name="Sphere_009" parent="." index="329" unique_id=1274812312]
 material_override = SubResource("StandardMaterial3D_6pv8b")
 
-[node name="Sphere_010" parent="." index="328" unique_id=1715845542]
+[node name="Sphere_010" parent="." index="330" unique_id=737059285]
 transform = Transform3D(0.90878254, 0, 0, 0, 1, 0, 0, 0, 0.92674506, 1.5689831, 10.766107, 9.88632)
 material_override = SubResource("StandardMaterial3D_owc55")
 
-[node name="Sphere_011" parent="." index="329" unique_id=808946383]
+[node name="Sphere_011" parent="." index="331" unique_id=1298720116]
 transform = Transform3D(0.90878254, 0, 0, 0, 1, 0, 0, 0, 0.92674506, 31.004288, 10.846883, 3.6094952)
 material_override = SubResource("StandardMaterial3D_yg3cy")
 
-[node name="Sphere_012" parent="." index="330" unique_id=903340961]
+[node name="Sphere_012" parent="." index="332" unique_id=447384245]
 transform = Transform3D(0.90878254, 0, 0, 0, 1, 0, 0, 0, 0.92674506, -14.115338, 10.770959, 9.922491)
 material_override = SubResource("StandardMaterial3D_cjvmv")
 
-[node name="Sphere_013" parent="." index="331" unique_id=1056992157]
+[node name="Sphere_013" parent="." index="333" unique_id=227001654]
 material_override = SubResource("StandardMaterial3D_tnrqx")
 
-[node name="Sphere_014" parent="." index="332" unique_id=867340869]
+[node name="Sphere_014" parent="." index="334" unique_id=1690075356]
 material_override = SubResource("StandardMaterial3D_lwjbo")
 
-[node name="Sphere_015" parent="." index="333" unique_id=55798537]
+[node name="Sphere_015" parent="." index="335" unique_id=1931306667]
 transform = Transform3D(0.90878254, 0, 0, 0, 1, 0, 0, 0, 0.92674506, -33.213757, 10.770801, 9.988398)
 material_override = SubResource("StandardMaterial3D_74efu")
 
-[node name="Sphere_016" parent="." index="334" unique_id=978552309]
+[node name="Sphere_016" parent="." index="336" unique_id=1744636648]
 transform = Transform3D(0.90878254, 0, 0, 0, 1, 0, 0, 0, 0.92674506, -50.42954, 10.764109, 10.042531)
 material_override = SubResource("StandardMaterial3D_l1f30")
 
-[node name="Sphere_017" parent="." index="335" unique_id=446330906]
+[node name="Sphere_017" parent="." index="337" unique_id=1058880037]
 material_override = SubResource("StandardMaterial3D_gbcfe")
 
-[node name="Sphere_018" parent="." index="336" unique_id=1443672154]
+[node name="Sphere_018" parent="." index="338" unique_id=1234424475]
 material_override = SubResource("StandardMaterial3D_nhncg")
 
-[node name="Sphere_019" parent="." index="337" unique_id=2028074948]
+[node name="Sphere_019" parent="." index="339" unique_id=1446901804]
 material_override = SubResource("StandardMaterial3D_do2rv")
 
-[node name="Sphere_020" parent="." index="338" unique_id=1762674850]
+[node name="Sphere_020" parent="." index="340" unique_id=1892713169]
 material_override = SubResource("StandardMaterial3D_q2puc")
 
-[node name="Sphere_021" parent="." index="339" unique_id=337999783]
+[node name="Sphere_021" parent="." index="341" unique_id=2120272957]
 transform = Transform3D(0.90878254, 0, 0, 0, 1, 0, 0, 0, 0.92674506, 25.38832, 10.771682, 3.4295056)
 material_override = SubResource("StandardMaterial3D_acaaq")
 
-[node name="Sphere_022" parent="." index="340" unique_id=1196851146]
+[node name="Sphere_022" parent="." index="342" unique_id=1459128652]
 transform = Transform3D(0.90878254, 0, 0, 0, 1, 0, 0, 0, 0.92674506, 20.951597, 10.770551, 3.4448686)
 material_override = SubResource("StandardMaterial3D_3afi8")
 
-[node name="Sphere_023" parent="." index="341" unique_id=324904146]
+[node name="Sphere_023" parent="." index="343" unique_id=495906798]
 material_override = SubResource("StandardMaterial3D_e5i52")
 
-[node name="Sphere_024" parent="." index="342" unique_id=1292869475]
+[node name="Sphere_024" parent="." index="344" unique_id=305643759]
 material_override = SubResource("StandardMaterial3D_pi358")
 
-[node name="Sphere_025" parent="." index="343" unique_id=1511669772]
+[node name="Sphere_025" parent="." index="345" unique_id=1103710442]
 transform = Transform3D(0.90878254, 0, 0, 0, 1, 0, 0, 0, 0.92674506, 20.947853, 10.772476, -2.577979)
 material_override = SubResource("StandardMaterial3D_eraax")
 
-[node name="Sphere_026" parent="." index="344" unique_id=1882947554]
+[node name="Sphere_026" parent="." index="346" unique_id=518340539]
 transform = Transform3D(0.90878254, 0, 0, 0, 1, 0, 0, 0, 0.92674506, 25.404291, 10.773137, -2.576954)
 material_override = SubResource("StandardMaterial3D_ej7tp")
 
-[node name="Sphere_027" parent="." index="345" unique_id=2008555686]
+[node name="Sphere_027" parent="." index="347" unique_id=2058275582]
 material_override = SubResource("StandardMaterial3D_wycc8")
 
-[node name="Sphere_028" parent="." index="346" unique_id=1755199934]
+[node name="Sphere_028" parent="." index="348" unique_id=1816002340]
 material_override = SubResource("StandardMaterial3D_j5idk")
 
-[node name="Sphere_029" parent="." index="347" unique_id=1647930250]
+[node name="Sphere_029" parent="." index="349" unique_id=1752971350]
 transform = Transform3D(0.90878254, 0, 0, 0, 1, 0, 0, 0, 0.92674506, 31.007977, 10.840168, -2.5686793)
 material_override = SubResource("StandardMaterial3D_du1e5")

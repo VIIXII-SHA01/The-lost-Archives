@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dh3yygbyfsj2t"]
+
+[ext_resource type="PackedScene" uid="uid://dymrmng53mhp1" path="res://glb/cgandilier.glb" id="1_78ld5"]
+
+[node name="cgandilier" unique_id=1473929133 instance=ExtResource("1_78ld5")]
