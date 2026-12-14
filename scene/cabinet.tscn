@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://dwl0u5w4ihqch"]
+
+[ext_resource type="PackedScene" uid="uid://cr5cq58wp8uh1" path="res://glb/cabinet.glb" id="1_kfqlq"]
+[ext_resource type="Texture2D" uid="uid://cajj7lu2ty30k" path="res://textures/door_knob_txtr.jpg" id="2_0trnp"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gpexk"]
+albedo_texture = ExtResource("2_0trnp")
+uv1_scale = Vector3(2, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_va01c"]
+albedo_texture = ExtResource("2_0trnp")
+uv1_scale = Vector3(1, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4nse1"]
+albedo_texture = ExtResource("2_0trnp")
+uv1_scale = Vector3(2, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lukjb"]
+albedo_texture = ExtResource("2_0trnp")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6fskx"]
+albedo_texture = ExtResource("2_0trnp")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6h1f7"]
+albedo_texture = ExtResource("2_0trnp")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_regd2"]
+albedo_texture = ExtResource("2_0trnp")
+
+[node name="cabinet" unique_id=1637572906 instance=ExtResource("1_kfqlq")]
+
+[node name="Cube" parent="." index="0" unique_id=1337364498]
+material_override = SubResource("StandardMaterial3D_gpexk")
+
+[node name="Cube_001" parent="." index="1" unique_id=2043474712]
+material_override = SubResource("StandardMaterial3D_va01c")
+
+[node name="Cube_002" parent="." index="2" unique_id=1605883530]
+material_override = SubResource("StandardMaterial3D_4nse1")
+
+[node name="Cube_003" parent="." index="3" unique_id=802121767]
+material_override = SubResource("StandardMaterial3D_lukjb")
+
+[node name="Cube_004" parent="." index="4" unique_id=1252519902]
+material_override = SubResource("StandardMaterial3D_6fskx")
+
+[node name="Cube_005" parent="." index="5" unique_id=1588409614]
+material_override = SubResource("StandardMaterial3D_6h1f7")
+
+[node name="Cube_006" parent="." index="6" unique_id=1261447849]
+material_override = SubResource("StandardMaterial3D_regd2")

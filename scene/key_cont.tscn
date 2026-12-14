@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cmqslv4yii634"]
+
+[ext_resource type="PackedScene" uid="uid://cidr8yj2a0hh7" path="res://glb/key_cont.glb" id="1_12138"]
+[ext_resource type="Texture2D" uid="uid://cajj7lu2ty30k" path="res://textures/door_knob_txtr.jpg" id="2_qupri"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wln31"]
+albedo_texture = ExtResource("2_qupri")
+
+[node name="key_cont" unique_id=1466222239 instance=ExtResource("1_12138")]
+
+[node name="node_0" parent="." index="0" unique_id=1151729378]
+material_override = SubResource("StandardMaterial3D_wln31")
