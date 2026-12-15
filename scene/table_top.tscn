@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://4xfpi0g51e67"]
+
+[ext_resource type="PackedScene" uid="uid://cygg6fqrjb3fw" path="res://glb/table_top.glb" id="1_lpi5h"]
+[ext_resource type="Texture2D" uid="uid://ef18datj14xe" path="res://textures/table_top.jpg" id="2_ia4v3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_agj3o"]
+albedo_texture = ExtResource("2_ia4v3")
+uv1_scale = Vector3(1, 2, 1)
+
+[node name="table_top" unique_id=706237717 instance=ExtResource("1_lpi5h")]
+
+[node name="node_0" parent="." index="0" unique_id=1495277556]
+material_override = SubResource("StandardMaterial3D_agj3o")

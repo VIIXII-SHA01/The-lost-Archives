@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dw644os1nlq86"]
+
+[ext_resource type="PackedScene" uid="uid://8oct7yw2bct5" path="res://glb/cabin_door.glb" id="1_hf6p2"]
+[ext_resource type="Texture2D" uid="uid://b6uim5m7bpk13" path="res://textures/cabin_door.jpg" id="2_54lb3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cl2sn"]
+albedo_texture = ExtResource("2_54lb3")
+uv1_scale = Vector3(5, 5, 1)
+
+[node name="cabin_door" unique_id=1887819745 instance=ExtResource("1_hf6p2")]
+
+[node name="node_0" parent="." index="0" unique_id=1464236089]
+material_override = SubResource("StandardMaterial3D_cl2sn")

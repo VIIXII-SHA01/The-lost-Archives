@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cvplq8q2k8i5x"]
+
+[ext_resource type="PackedScene" uid="uid://dlnck1v2m3mu0" path="res://glb/table_leg.glb" id="1_mpf7i"]
+[ext_resource type="Texture2D" uid="uid://q6ds7rdtaikg" path="res://textures/pc_chair.jpg" id="2_t26eh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3mpmw"]
+albedo_texture = ExtResource("2_t26eh")
+
+[node name="table_leg" unique_id=1571153167 instance=ExtResource("1_mpf7i")]
+
+[node name="node_0" parent="." index="0" unique_id=592070533]
+material_override = SubResource("StandardMaterial3D_3mpmw")

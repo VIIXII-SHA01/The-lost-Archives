@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bex5er131ophs"]
+
+[ext_resource type="PackedScene" uid="uid://bwuqr5ra5kpah" path="res://glb/drawer.glb" id="1_owtvu"]
+[ext_resource type="Texture2D" uid="uid://b6uim5m7bpk13" path="res://textures/cabin_door.jpg" id="2_dkiam"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7ny4s"]
+albedo_texture = ExtResource("2_dkiam")
+uv1_scale = Vector3(4, 4, 1)
+
+[node name="drawer" unique_id=937905786 instance=ExtResource("1_owtvu")]
+
+[node name="Cube" parent="." index="0" unique_id=1308271937]
+material_override = SubResource("StandardMaterial3D_7ny4s")
+
+[node name="Cube_001" parent="." index="1" unique_id=432767571]
+material_override = SubResource("StandardMaterial3D_7ny4s")
+
+[node name="Cube_002" parent="." index="2" unique_id=1603622814]
+material_override = SubResource("StandardMaterial3D_7ny4s")
+
+[node name="Cube_003" parent="." index="3" unique_id=1757071183]
+material_override = SubResource("StandardMaterial3D_7ny4s")
+
+[node name="Cube_004" parent="." index="4" unique_id=856535365]
+material_override = SubResource("StandardMaterial3D_7ny4s")
+
+[node name="Cube_005" parent="." index="5" unique_id=222154624]
+material_override = SubResource("StandardMaterial3D_7ny4s")
+
+[node name="Cube_006" parent="." index="6" unique_id=78725255]
+material_override = SubResource("StandardMaterial3D_7ny4s")
+
+[node name="Cube_007" parent="." index="7" unique_id=40001781]
+material_override = SubResource("StandardMaterial3D_7ny4s")
+
+[node name="Cube_008" parent="." index="8" unique_id=1867730100]
+material_override = SubResource("StandardMaterial3D_7ny4s")
+
+[node name="Cube_009" parent="." index="9" unique_id=1350072306]
+material_override = SubResource("StandardMaterial3D_7ny4s")
