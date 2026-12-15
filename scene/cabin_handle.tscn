@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://3m3qh46x7ork"]
+
+[ext_resource type="PackedScene" uid="uid://j1it27oxl2jj" path="res://glb/cabin_handle.glb" id="1_f86oa"]
+
+[node name="cabin_handle" unique_id=1536961675 instance=ExtResource("1_f86oa")]
+
+[node name="node_0" parent="." index="0" unique_id=1919435198]
+transform = Transform3D(0.07217428, 0.25814402, -0.96340656, -0.9973922, 0.018680079, -0.06971499, 0, 0.96592575, 0.25881904, 0, 0.42064244, 0)

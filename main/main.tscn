@@ -60,6 +60,8 @@
 [ext_resource type="PackedScene" uid="uid://cvplq8q2k8i5x" path="res://scene/table_leg.tscn" id="58_7ny4s"]
 [ext_resource type="PackedScene" uid="uid://4xfpi0g51e67" path="res://scene/table_top.tscn" id="59_agj3o"]
 [ext_resource type="PackedScene" uid="uid://b06wxc00p4wsk" path="res://scene/socket.tscn" id="60_l6210"]
+[ext_resource type="PackedScene" uid="uid://3m3qh46x7ork" path="res://scene/cabin_handle.tscn" id="61_6upbg"]
+[ext_resource type="PackedScene" uid="uid://csd7obpxp870s" path="res://scene/ceiling_fan.tscn" id="62_umo15"]
 
 [node name="Main" type="Node3D" unique_id=1579762616]
 
@@ -1946,3 +1948,42 @@ transform = Transform3D(-1.7933288, 0, -0.45903856, 0, 2.3164136, 0, 0.37329322,
 
 [node name="coffee_chair44" parent="." unique_id=921600060 instance=ExtResource("48_v40no")]
 transform = Transform3D(1.7255118, 0, 0.75602573, 0, 2.3164136, 0, -0.61480504, 0, 2.1218617, -13.589295, 2.0389001, -34.034542)
+
+[node name="cabin_handle" parent="." unique_id=1536961675 instance=ExtResource("61_6upbg")]
+transform = Transform3D(-0.5024875, -0.035912734, -0.17433289, -0.054331865, 0.3508093, -0.008979041, 0.16948378, 0.005985346, -0.51974237, 24.353127, 2.7983615, -37.5194)
+
+[node name="cabin_handle2" parent="." unique_id=385892174 instance=ExtResource("61_6upbg")]
+transform = Transform3D(-0.5024875, -0.035912734, -0.17433289, -0.054331865, 0.3508093, -0.008979041, 0.16948378, 0.005985346, -0.51974237, 24.353127, 2.7983615, -37.62336)
+
+[node name="cabin_handle3" parent="." unique_id=1241248263 instance=ExtResource("61_6upbg")]
+transform = Transform3D(-0.5024875, -0.035912734, -0.17433289, -0.054331865, 0.3508093, -0.008979041, 0.16948378, 0.005985346, -0.51974237, 24.353127, 2.7983615, -39.672657)
+
+[node name="cabin_handle4" parent="." unique_id=105466515 instance=ExtResource("61_6upbg")]
+transform = Transform3D(-0.5024875, -0.035912734, -0.17433289, -0.054331865, 0.3508093, -0.008979041, 0.16948378, 0.005985346, -0.51974237, 24.353127, 2.7983615, -39.776615)
+
+[node name="cabin_handle5" parent="." unique_id=985568012 instance=ExtResource("61_6upbg")]
+transform = Transform3D(-0.5024875, -0.035912734, -0.17433289, -0.054331865, 0.3508093, -0.008979041, 0.16948378, 0.005985346, -0.51974237, 24.353127, 2.7983615, -41.779305)
+
+[node name="cabin_handle6" parent="." unique_id=875055844 instance=ExtResource("61_6upbg")]
+transform = Transform3D(-0.5024875, -0.035912734, -0.17433289, -0.054331865, 0.3508093, -0.008979041, 0.16948378, 0.005985346, -0.51974237, 24.353127, 2.7983615, -41.883263)
+
+[node name="cabin_handle7" parent="." unique_id=390616039 instance=ExtResource("61_6upbg")]
+transform = Transform3D(-0.13861383, -0.0037805089, 0.5293819, -0.054091915, 0.35082614, -0.0089281555, -0.5118893, -0.036048442, -0.14240724, 21.667562, 2.797922, -33.520813)
+
+[node name="cabin_handle8" parent="." unique_id=1272079896 instance=ExtResource("61_6upbg")]
+transform = Transform3D(-0.13861383, -0.0037805089, 0.5293819, -0.054091915, 0.35082614, -0.0089281555, -0.5118893, -0.036048442, -0.14240724, 21.783428, 2.797922, -33.520813)
+
+[node name="cabin_handle9" parent="." unique_id=471743295 instance=ExtResource("61_6upbg")]
+transform = Transform3D(-0.13861383, -0.0037805089, 0.5293819, -0.054091915, 0.35082614, -0.0089281555, -0.5118893, -0.036048442, -0.14240724, 19.563747, 2.797922, -33.520813)
+
+[node name="cabin_handle10" parent="." unique_id=1877509499 instance=ExtResource("61_6upbg")]
+transform = Transform3D(-0.13861383, -0.0037805089, 0.5293819, -0.054091915, 0.35082614, -0.0089281555, -0.5118893, -0.036048442, -0.14240724, 19.679613, 2.797922, -33.520813)
+
+[node name="cabin_handle11" parent="." unique_id=1018027724 instance=ExtResource("61_6upbg")]
+transform = Transform3D(-0.13861382, -0.0037805068, 0.5293819, -0.06252224, 0.3501842, -0.0112743005, -0.51092803, -0.041826352, -0.14224075, 17.40229, 2.797922, -33.505318)
+
+[node name="cabin_handle12" parent="." unique_id=1066937920 instance=ExtResource("61_6upbg")]
+transform = Transform3D(-0.13861382, -0.0037805068, 0.5293819, -0.06252224, 0.3501842, -0.0112743005, -0.51092803, -0.041826352, -0.14224075, 17.518156, 2.797922, -33.505318)
+
+[node name="ceiling_fan" parent="." unique_id=186033750 instance=ExtResource("62_umo15")]
+transform = Transform3D(3.4187703, 0, 0, 0, 1.8950956, -1.4786243, 0, 2.297709, 1.2195344, 21.442955, 9.960541, -38.679054)
