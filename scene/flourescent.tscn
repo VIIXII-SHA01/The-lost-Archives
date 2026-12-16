@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cct448wa1texq"]
+
+[ext_resource type="PackedScene" uid="uid://dxxkha3gscce8" path="res://glb/flourescent.glb" id="1_aw2ju"]
+[ext_resource type="Texture2D" uid="uid://vnttvqv0s0xk" path="res://textures/lamp text.jpg" id="2_vun2r"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hxvv5"]
+albedo_texture = ExtResource("2_vun2r")
+
+[node name="flourescent" unique_id=287503371 instance=ExtResource("1_aw2ju")]
+
+[node name="node_0" parent="." index="0" unique_id=1846331759]
+transform = Transform3D(1, 0, 0, 0, 0.870141, -0.49280247, 0, 0.49280247, 0.870141, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_hxvv5")

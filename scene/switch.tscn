@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cvpihdmv5qu8a"]
+
+[ext_resource type="PackedScene" uid="uid://ccysd651fbnwy" path="res://glb/switch.glb" id="1_qbno6"]
+[ext_resource type="Texture2D" uid="uid://rvgsunm16ew0" path="res://textures/silver_balanced.png" id="2_dtkvk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1fdkm"]
+albedo_texture = ExtResource("2_dtkvk")
+
+[node name="switch" unique_id=1806069581 instance=ExtResource("1_qbno6")]
+
+[node name="node_0" parent="." index="0" unique_id=578155498]
+material_override = SubResource("StandardMaterial3D_1fdkm")

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bqhskq30desn6"]
+
+[ext_resource type="PackedScene" uid="uid://db1xvllhhqehq" path="res://glb/drawer_handle.glb" id="1_kjemx"]
+[ext_resource type="Texture2D" uid="uid://c0sckfoxvj4nv" path="res://textures/tv_body.jpg" id="2_gmg50"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e4lmg"]
+albedo_texture = ExtResource("2_gmg50")
+
+[node name="drawer_handle" unique_id=505761588 instance=ExtResource("1_kjemx")]
+
+[node name="node_0" parent="." index="0" unique_id=1311072350]
+material_override = SubResource("StandardMaterial3D_e4lmg")
