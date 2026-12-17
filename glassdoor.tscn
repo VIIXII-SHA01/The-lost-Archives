@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c6ik03y8imj1k"]
+
+[ext_resource type="PackedScene" uid="uid://bfc43ltmp012g" path="res://glb/glassdoor.glb" id="1_8e40r"]
+[ext_resource type="Texture2D" uid="uid://bmvecactavikg" path="res://textures/door_glass.webp" id="2_p46rt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wjia5"]
+blend_mode = 3
+albedo_color = Color(2.9289904, 2.9289904, 2.9289904, 0)
+albedo_texture = ExtResource("2_p46rt")
+uv1_scale = Vector3(1.5, 1, 1)
+
+[node name="glassdoor" unique_id=218624698 instance=ExtResource("1_8e40r")]
+
+[node name="Cube" parent="." index="0" unique_id=1266409589]
+transform = Transform3D(0.024337864, 0, 0, 0, 1.647169, 0, 0, 0, 0.74318606, -0.00043678284, 1.6732904, 0.009608388)
+material_override = SubResource("StandardMaterial3D_wjia5")

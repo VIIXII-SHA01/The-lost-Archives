@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dkf6vd3nua7be"]
+
+[ext_resource type="PackedScene" uid="uid://c0jgupl00bqa2" path="res://glb/electricfan.glb" id="1_t0ito"]
+[ext_resource type="Texture2D" uid="uid://c0sckfoxvj4nv" path="res://textures/tv_body.jpg" id="2_6h0nh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lt5bs"]
+albedo_texture = ExtResource("2_6h0nh")
+
+[node name="electricfan" unique_id=1522972358 instance=ExtResource("1_t0ito")]
+
+[node name="node_0" parent="." index="0" unique_id=223240600]
+material_override = SubResource("StandardMaterial3D_lt5bs")
