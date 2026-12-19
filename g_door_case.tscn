@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bwalcygsv2ysc"]
+
+[ext_resource type="PackedScene" uid="uid://7fu5g2uts1il" path="res://glb/g_door_case.glb" id="1_jvrp1"]
+[ext_resource type="Texture2D" uid="uid://c0sckfoxvj4nv" path="res://textures/tv_body.jpg" id="2_qwx0c"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kyw4s"]
+albedo_texture = ExtResource("2_qwx0c")
+
+[node name="g_door_case" unique_id=1681160586 instance=ExtResource("1_jvrp1")]
+
+[node name="node_0" parent="." index="0" unique_id=1793638356]
+material_override = SubResource("StandardMaterial3D_kyw4s")
