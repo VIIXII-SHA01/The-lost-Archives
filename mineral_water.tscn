@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cmm8nxasrbx8e"]
+
+[ext_resource type="PackedScene" uid="uid://im5cv2a1spop" path="res://glb/mineral_water.glb" id="1_cnuwg"]
+
+[node name="mineral_water" unique_id=1867569253 instance=ExtResource("1_cnuwg")]
+
+[node name="node_0" parent="." index="0" unique_id=1667398876]
+transform = Transform3D(1, 0, 0, 0, -3.5762787e-07, -0.99999994, 0, 0.99999994, -3.5762787e-07, 0, -0.01918702, 0.028686047)
+
+[node name="node_0_001" parent="." index="1" unique_id=1706602002]
+transform = Transform3D(1, 0, 0, 0, -3.5762787e-07, -0.99999994, 0, 0.99999994, -3.5762787e-07, 0, 0, 0.029741764)

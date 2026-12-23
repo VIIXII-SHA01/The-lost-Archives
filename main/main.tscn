@@ -70,6 +70,8 @@
 [ext_resource type="PackedScene" uid="uid://dkf6vd3nua7be" path="res://electricfan.tscn" id="68_uwwqy"]
 [ext_resource type="PackedScene" uid="uid://1bwwx0r62llj" path="res://building_lamp.tscn" id="69_hf28p"]
 [ext_resource type="PackedScene" uid="uid://bwalcygsv2ysc" path="res://g_door_case.tscn" id="70_7dsnv"]
+[ext_resource type="PackedScene" uid="uid://cjsekp5q1j40e" path="res://foundation.tscn" id="71_4jx8u"]
+[ext_resource type="PackedScene" uid="uid://dv8esrngphe5q" path="res://desk.tscn" id="72_6iflu"]
 
 [node name="Main" type="Node3D" unique_id=1579762616]
 
@@ -2805,3 +2807,9 @@ transform = Transform3D(0.023954382, -1.0999535, 0, 3.9463706, 0.006676694, 0, 0
 
 [node name="g_door_case5" parent="." unique_id=146549483 instance=ExtResource("70_7dsnv")]
 transform = Transform3D(2.343603, 0, 0, 0, 1.0999739, 0, 0, 0, 0.8028125, -9.973685, 4.465766, -9.392153)
+
+[node name="foundation" parent="." unique_id=935264514 instance=ExtResource("71_4jx8u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.22412, 4.527594, 45.65127)
+
+[node name="desk" parent="." unique_id=1517524703 instance=ExtResource("72_6iflu")]
+transform = Transform3D(-2.9481646e-08, 0, 0.46514967, 0, 0.6983305, 0, -0.6744615, 0, -2.0332338e-08, -20.219084, 3.7408972, 39.225574)
