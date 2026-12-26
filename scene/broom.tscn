@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b8d1ok4mlyfxs"]
+
+[ext_resource type="PackedScene" uid="uid://ymurvwonyteq" path="res://glb/broom.glb" id="1_wfi6m"]
+[ext_resource type="Texture2D" uid="uid://vaihxq6hmpft" path="res://textures/broom_texture.jpg" id="2_ryosi"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m0bb6"]
+albedo_texture = ExtResource("2_ryosi")
+
+[node name="broom" unique_id=794109205 instance=ExtResource("1_wfi6m")]
+
+[node name="node_0" parent="." index="0" unique_id=1186473796]
+material_override = SubResource("StandardMaterial3D_m0bb6")

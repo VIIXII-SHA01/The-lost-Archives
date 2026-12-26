@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bi2ld7n4ay8jp"]
+
+[ext_resource type="PackedScene" uid="uid://b05t2oyenoyyy" path="res://glb/plant.glb" id="1_jg8dt"]
+[ext_resource type="Texture2D" uid="uid://bq3ksf3rg2ljn" path="res://textures/plant_texture.jpg" id="2_58bds"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bk7po"]
+albedo_texture = ExtResource("2_58bds")
+
+[node name="plant" unique_id=2126692723 instance=ExtResource("1_jg8dt")]
+
+[node name="node_0" parent="." index="0" unique_id=1026791779]
+material_override = SubResource("StandardMaterial3D_bk7po")

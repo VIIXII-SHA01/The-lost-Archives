@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://23t5ypq1qupp"]
+
+[ext_resource type="PackedScene" uid="uid://cqp0qvpbfe6ti" path="res://glb/glass_d_hand.glb" id="1_h6duw"]
+[ext_resource type="Texture2D" uid="uid://dthv7w4wm205m" path="res://textures/railings_stick_BRIGHT_CONTRAST.jpg" id="2_kp8pu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6iflu"]
+albedo_texture = ExtResource("2_kp8pu")
+uv1_scale = Vector3(2, 1, 1)
+
+[node name="glass_d_hand" unique_id=1048619039 instance=ExtResource("1_h6duw")]
+
+[node name="node_0" parent="." index="0" unique_id=1228516984]
+material_override = SubResource("StandardMaterial3D_6iflu")

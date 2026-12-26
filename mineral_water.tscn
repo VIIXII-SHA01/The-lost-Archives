@@ -1,11 +1,21 @@
 [gd_scene format=3 uid="uid://cmm8nxasrbx8e"]
 
 [ext_resource type="PackedScene" uid="uid://im5cv2a1spop" path="res://glb/mineral_water.glb" id="1_cnuwg"]
+[ext_resource type="Texture2D" uid="uid://4f4q05qfeqen" path="res://textures/bottle_txtr.jpg" id="2_7rlt1"]
+[ext_resource type="Texture2D" uid="uid://t2v8dfqr75c4" path="res://textures/mineral_water_texture.jpg" id="3_fbrp2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ote7a"]
+albedo_texture = ExtResource("2_7rlt1")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4hkua"]
+albedo_texture = ExtResource("3_fbrp2")
 
 [node name="mineral_water" unique_id=1867569253 instance=ExtResource("1_cnuwg")]
 
 [node name="node_0" parent="." index="0" unique_id=1667398876]
 transform = Transform3D(1, 0, 0, 0, -3.5762787e-07, -0.99999994, 0, 0.99999994, -3.5762787e-07, 0, -0.01918702, 0.028686047)
+material_override = SubResource("StandardMaterial3D_ote7a")
 
 [node name="node_0_001" parent="." index="1" unique_id=1706602002]
 transform = Transform3D(1, 0, 0, 0, -3.5762787e-07, -0.99999994, 0, 0.99999994, -3.5762787e-07, 0, 0, 0.029741764)
+material_override = SubResource("StandardMaterial3D_4hkua")

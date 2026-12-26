@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://det37yma5wc7v"]
+
+[ext_resource type="PackedScene" uid="uid://b4qm47j0fpsx4" path="res://glb/gate.glb" id="1_injso"]
+[ext_resource type="Texture2D" uid="uid://dktywwsltl324" path="res://textures/balde_texture.webp" id="2_bm6u2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ovl24"]
+albedo_texture = ExtResource("2_bm6u2")
+
+[node name="gate" unique_id=1224149407 instance=ExtResource("1_injso")]
+
+[node name="node_0" parent="." index="0" unique_id=1764957140]
+material_override = SubResource("StandardMaterial3D_ovl24")

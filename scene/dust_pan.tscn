@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://1ym17pfbt813"]
+
+[ext_resource type="PackedScene" uid="uid://cm1n2lne8la" path="res://glb/dust_pan.glb" id="1_chfpp"]
+[ext_resource type="Texture2D" uid="uid://crfilimyxytyf" path="res://textures/pump_bottle.jpg" id="2_brwvq"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tjf2p"]
+albedo_texture = ExtResource("2_brwvq")
+
+[node name="dust_pan" unique_id=1450061614 instance=ExtResource("1_chfpp")]
+
+[node name="node_0" parent="." index="0" unique_id=1161291392]
+material_override = SubResource("StandardMaterial3D_tjf2p")

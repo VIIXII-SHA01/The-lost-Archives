@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://c0a14arw671iv"]
+
+[ext_resource type="PackedScene" uid="uid://bf54ykgykqqjl" path="res://glb/fire_extinguisher.glb" id="1_qbty3"]
+[ext_resource type="Texture2D" uid="uid://r34770awjdhk" path="res://textures/hoose_fire.webp" id="2_yu4g6"]
+[ext_resource type="Texture2D" uid="uid://bapklwcluh3nd" path="res://textures/fire_ex_b.webp" id="3_6wmm6"]
+[ext_resource type="Texture2D" uid="uid://5r4khonawdxg" path="res://textures/scale_txtr.jpg" id="4_jopbx"]
+[ext_resource type="Texture2D" uid="uid://ckg2d1hms72x4" path="res://textures/long_pc_table_txtr.jpg" id="5_qt1tv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_reh2a"]
+albedo_texture = ExtResource("2_yu4g6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_73sti"]
+albedo_texture = ExtResource("3_6wmm6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tjf2p"]
+albedo_texture = ExtResource("4_jopbx")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gjwcs"]
+albedo_texture = ExtResource("5_qt1tv")
+
+[node name="fire_extinguisher" unique_id=575297079 instance=ExtResource("1_qbty3")]
+
+[node name="node_0" parent="." index="0" unique_id=1323433185]
+material_override = SubResource("StandardMaterial3D_reh2a")
+
+[node name="node_0_001" parent="." index="1" unique_id=131050180]
+material_override = SubResource("StandardMaterial3D_73sti")
+
+[node name="node_0_002" parent="." index="2" unique_id=1582620200]
+material_override = SubResource("StandardMaterial3D_tjf2p")
+
+[node name="Sphere" parent="." index="3" unique_id=770922991]
+material_override = SubResource("StandardMaterial3D_gjwcs")
