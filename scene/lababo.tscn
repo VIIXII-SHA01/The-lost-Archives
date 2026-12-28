@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://c8xn2ouge0b38"]
+
+[ext_resource type="PackedScene" uid="uid://h34ftgvkxjjl" path="res://glb/lababo.glb" id="1_80gux"]
+[ext_resource type="Texture2D" uid="uid://dco6nru4j54b1" path="res://textures/stair inside.jpg" id="2_5nhme"]
+[ext_resource type="Texture2D" uid="uid://cket86q6f1oxv" path="res://textures/brown wall.png" id="2_qc553"]
+[ext_resource type="Texture2D" uid="uid://dthv7w4wm205m" path="res://textures/railings_stick_BRIGHT_CONTRAST.jpg" id="3_51ii8"]
+[ext_resource type="Texture2D" uid="uid://cw6a3byphr1nw" path="res://textures/cabinet_txtr.jpg" id="3_787ry"]
+[ext_resource type="Texture2D" uid="uid://crfilimyxytyf" path="res://textures/pump_bottle.jpg" id="4_5nhme"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_787ry"]
+albedo_texture = ExtResource("2_5nhme")
+uv1_scale = Vector3(2, 20, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5nhme"]
+albedo_texture = ExtResource("2_5nhme")
+uv1_scale = Vector3(2, 20, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e4s7u"]
+albedo_texture = ExtResource("3_787ry")
+uv1_scale = Vector3(5, 10, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2dyqj"]
+albedo_texture = ExtResource("3_787ry")
+uv1_scale = Vector3(5, 10, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f5661"]
+albedo_texture = ExtResource("3_787ry")
+uv1_scale = Vector3(5, 10, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_374gf"]
+albedo_texture = ExtResource("3_787ry")
+uv1_scale = Vector3(2, 12, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xxesp"]
+albedo_texture = ExtResource("3_787ry")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g6mc1"]
+albedo_texture = ExtResource("3_787ry")
+uv1_scale = Vector3(5, 10, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uv824"]
+albedo_texture = ExtResource("2_qc553")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_46muq"]
+albedo_texture = ExtResource("2_qc553")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_571ru"]
+albedo_texture = ExtResource("3_51ii8")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_snp3r"]
+albedo_texture = ExtResource("4_5nhme")
+
+[node name="lababo" unique_id=1276556291 instance=ExtResource("1_80gux")]
+
+[node name="Cube" parent="." index="0" unique_id=480493116]
+material_override = SubResource("StandardMaterial3D_787ry")
+
+[node name="Cube_001" parent="." index="1" unique_id=855963835]
+material_override = SubResource("StandardMaterial3D_5nhme")
+
+[node name="Cube_002" parent="." index="2" unique_id=952249026]
+material_override = SubResource("StandardMaterial3D_e4s7u")
+
+[node name="Cube_003" parent="." index="3" unique_id=1073457755]
+material_override = SubResource("StandardMaterial3D_2dyqj")
+
+[node name="Cube_006" parent="." index="4" unique_id=1295506478]
+material_override = SubResource("StandardMaterial3D_f5661")
+
+[node name="Cube_007" parent="." index="5" unique_id=779652772]
+material_override = SubResource("StandardMaterial3D_374gf")
+
+[node name="Cube_008" parent="." index="6" unique_id=1656153390]
+material_override = SubResource("StandardMaterial3D_xxesp")
+
+[node name="Cube_009" parent="." index="7" unique_id=826296002]
+material_override = SubResource("StandardMaterial3D_g6mc1")
+
+[node name="Cylinder" parent="." index="8" unique_id=1233138699]
+material_override = SubResource("StandardMaterial3D_uv824")
+
+[node name="Cylinder_001" parent="." index="9" unique_id=77538707]
+material_override = SubResource("StandardMaterial3D_46muq")
+
+[node name="node_0" parent="." index="10" unique_id=83963096]
+material_override = SubResource("StandardMaterial3D_571ru")
+
+[node name="node_0_001" parent="." index="11" unique_id=1826161727]
+material_override = SubResource("StandardMaterial3D_snp3r")

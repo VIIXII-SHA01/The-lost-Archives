@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b2vf1jw7xyoxh"]
+
+[ext_resource type="PackedScene" uid="uid://0ldst2vl5ai2" path="res://glb/tab.glb" id="1_j5rsk"]
+[ext_resource type="Texture2D" uid="uid://b117bmvjrfjg3" path="res://textures/dirty ceil.jpg" id="2_70i6g"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_571ru"]
+albedo_texture = ExtResource("2_70i6g")
+uv1_scale = Vector3(20, 5, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gmy4t"]
+albedo_texture = ExtResource("2_70i6g")
+uv1_scale = Vector3(30, 5, 1)
+
+[node name="tab" unique_id=463983318 instance=ExtResource("1_j5rsk")]
+
+[node name="Cube" parent="." index="0" unique_id=1461998867]
+material_override = SubResource("StandardMaterial3D_571ru")
+
+[node name="Cube_003" parent="." index="1" unique_id=120678674]
+material_override = SubResource("StandardMaterial3D_gmy4t")

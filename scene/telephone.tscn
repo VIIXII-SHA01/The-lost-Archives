@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://7nyalc32oiyv"]
+
+[ext_resource type="PackedScene" uid="uid://c4rc5ql3gbf8a" path="res://telephone.glb" id="1_3vtmj"]
+[ext_resource type="Texture2D" uid="uid://c0sckfoxvj4nv" path="res://textures/tv_body.jpg" id="2_ap1kh"]
+[ext_resource type="Texture2D" uid="uid://cv07ssmyktwre" path="res://textures/glassy_display.jpg" id="3_geet0"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_onlwx"]
+albedo_texture = ExtResource("2_ap1kh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gpx50"]
+albedo_texture = ExtResource("3_geet0")
+
+[node name="telephone" unique_id=497311138 instance=ExtResource("1_3vtmj")]
+
+[node name="node_0_001" parent="." index="0" unique_id=1788857432]
+material_override = SubResource("StandardMaterial3D_onlwx")
+
+[node name="Sphere" parent="." index="1" unique_id=849175348]
+material_override = SubResource("StandardMaterial3D_gpx50")

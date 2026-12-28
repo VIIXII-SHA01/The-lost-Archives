@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://calst5l1vy5kb"]
+
+[ext_resource type="PackedScene" uid="uid://cl3luu13h783g" path="res://glb/hand_wash_l.glb" id="1_wocyt"]
+[ext_resource type="Texture2D" uid="uid://ckg2d1hms72x4" path="res://textures/long_pc_table_txtr.jpg" id="2_5lr7r"]
+[ext_resource type="Texture2D" uid="uid://crfilimyxytyf" path="res://textures/pump_bottle.jpg" id="3_5mu3s"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_46muq"]
+albedo_texture = ExtResource("2_5lr7r")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_snp3r"]
+albedo_texture = ExtResource("3_5mu3s")
+
+[node name="hand_wash_l" unique_id=1304199925 instance=ExtResource("1_wocyt")]
+
+[node name="node_0" parent="." index="0" unique_id=1247744562]
+material_override = SubResource("StandardMaterial3D_46muq")
+
+[node name="node_0_001" parent="." index="1" unique_id=901398036]
+material_override = SubResource("StandardMaterial3D_snp3r")

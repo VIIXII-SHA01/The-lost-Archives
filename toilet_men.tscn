@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://m0wo8om276ek"]
+
+[ext_resource type="PackedScene" uid="uid://bao13k2qmyhhp" path="res://glb/toilet_men.glb" id="1_tf30p"]
+[ext_resource type="Texture2D" uid="uid://dthv7w4wm205m" path="res://textures/railings_stick_BRIGHT_CONTRAST.jpg" id="2_1s6sc"]
+[ext_resource type="Texture2D" uid="uid://b117bmvjrfjg3" path="res://textures/dirty ceil.jpg" id="3_q4u0h"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ol86d"]
+albedo_texture = ExtResource("2_1s6sc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qbfn8"]
+albedo_texture = ExtResource("3_q4u0h")
+
+[node name="toilet_men" unique_id=1690784273 instance=ExtResource("1_tf30p")]
+
+[node name="node_0" parent="." index="0" unique_id=135091822]
+material_override = SubResource("StandardMaterial3D_ol86d")
+
+[node name="node_0_001" parent="." index="1" unique_id=145784496]
+material_override = SubResource("StandardMaterial3D_qbfn8")

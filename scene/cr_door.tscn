@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bta2j42cg0wt6"]
+
+[ext_resource type="PackedScene" uid="uid://bh23w8p3tqb85" path="res://glb/cr_door.glb" id="1_wi6jh"]
+[ext_resource type="Texture2D" uid="uid://bvul0yy56bmr1" path="res://textures/drawer_txtr.jpg" id="2_c7xtu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nelid"]
+albedo_texture = ExtResource("2_c7xtu")
+
+[node name="cr_door" unique_id=1004300524 instance=ExtResource("1_wi6jh")]
+
+[node name="Cube" parent="." index="0" unique_id=829272003]
+material_override = SubResource("StandardMaterial3D_nelid")

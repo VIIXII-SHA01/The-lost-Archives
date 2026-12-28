@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cx4vbos47h51p"]
+
+[ext_resource type="PackedScene" uid="uid://db3furea8j1jr" path="res://glb/cartoon_closed.glb" id="1_5b8x6"]
+[ext_resource type="Texture2D" uid="uid://cxj1auu88vybh" path="res://textures/cartoon_cardboard_box_texture.jpg" id="2_20ipf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r4kxv"]
+albedo_texture = ExtResource("2_20ipf")
+
+[node name="cartoon_closed" unique_id=6833166 instance=ExtResource("1_5b8x6")]
+
+[node name="node_0" parent="." index="0" unique_id=1541008021]
+material_override = SubResource("StandardMaterial3D_r4kxv")
