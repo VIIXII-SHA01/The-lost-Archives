@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://b3vunjcfi0c0j"]
+
+[ext_resource type="PackedScene" uid="uid://ckdf8uirq3mv8" path="res://glb/drawer_cont.glb" id="1_t76gc"]
+[ext_resource type="Texture2D" uid="uid://vaihxq6hmpft" path="res://textures/broom_texture.jpg" id="2_26hxt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0yfeg"]
+albedo_texture = ExtResource("2_26hxt")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p66im"]
+albedo_texture = ExtResource("2_26hxt")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bfdoy"]
+albedo_texture = ExtResource("2_26hxt")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v6wbg"]
+albedo_texture = ExtResource("2_26hxt")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v8baf"]
+albedo_texture = ExtResource("2_26hxt")
+
+[node name="drawer_cont" unique_id=2062005912 instance=ExtResource("1_t76gc")]
+
+[node name="Cube" parent="." index="0" unique_id=971104979]
+material_override = SubResource("StandardMaterial3D_0yfeg")
+
+[node name="Cube_001" parent="." index="1" unique_id=1374595067]
+material_override = SubResource("StandardMaterial3D_p66im")
+
+[node name="Cube_002" parent="." index="2" unique_id=1989522987]
+material_override = SubResource("StandardMaterial3D_bfdoy")
+
+[node name="Cube_003" parent="." index="3" unique_id=1222386770]
+material_override = SubResource("StandardMaterial3D_v6wbg")
+
+[node name="Cube_004" parent="." index="4" unique_id=1145948788]
+material_override = SubResource("StandardMaterial3D_v8baf")

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dqg6l7cdy32hu"]
+
+[ext_resource type="PackedScene" uid="uid://yqir1lhkott8" path="res://glb/mop.glb" id="1_fu0ay"]
+[ext_resource type="Texture2D" uid="uid://b117bmvjrfjg3" path="res://textures/dirty ceil.jpg" id="2_g23fl"]
+[ext_resource type="Texture2D" uid="uid://crfilimyxytyf" path="res://textures/pump_bottle.jpg" id="3_opoei"]
+[ext_resource type="Texture2D" uid="uid://b6uim5m7bpk13" path="res://textures/cabin_door.jpg" id="4_s7vte"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5im8h"]
+albedo_texture = ExtResource("2_g23fl")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8bdj2"]
+albedo_texture = ExtResource("3_opoei")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vyxfo"]
+albedo_texture = ExtResource("4_s7vte")
+
+[node name="mop" unique_id=1638168494 instance=ExtResource("1_fu0ay")]
+
+[node name="node_0" parent="." index="0" unique_id=443472167]
+material_override = SubResource("StandardMaterial3D_5im8h")
+
+[node name="node_0_001" parent="." index="1" unique_id=570448692]
+material_override = SubResource("StandardMaterial3D_8bdj2")
+
+[node name="node_0_002" parent="." index="2" unique_id=1597039637]
+material_override = SubResource("StandardMaterial3D_vyxfo")
