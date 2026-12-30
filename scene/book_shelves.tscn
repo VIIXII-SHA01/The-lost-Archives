@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dc743etq0aiou"]
+
+[ext_resource type="PackedScene" uid="uid://cwj24e4yjqm1c" path="res://glb/book_shelves.glb" id="1_j2gej"]
+[ext_resource type="Texture2D" uid="uid://cc4owrnr8b3xj" path="res://textures/bookshelf_varnish_texture.png" id="2_1g2ep"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vyb7n"]
+albedo_texture = ExtResource("2_1g2ep")
+
+[node name="book_shelves" unique_id=440291164 instance=ExtResource("1_j2gej")]
+
+[node name="node_0" parent="." index="0" unique_id=1616158552]
+transform = Transform3D(1.2126133, 0, 0, 0, -5.4815854e-07, -1.666211, 0, 1.5327622, -5.958836e-07, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_vyb7n")

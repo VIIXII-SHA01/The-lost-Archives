@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://c0ae52x1gtjbt"]
 
 [ext_resource type="PackedScene" uid="uid://ciq5vd4fykkaf" path="res://glb/indoor.glb" id="1_105b7"]
-[ext_resource type="Texture2D" uid="uid://dm2ix26cjdjl0" path="res://textures/indoor_txtr.jpg" id="2_hgddp"]
+[ext_resource type="Texture2D" uid="uid://cmu7pylcsnbto" path="res://textures/shiny_brown_varnished_door_texture.jpg" id="2_105b7"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1j5wr"]
-albedo_texture = ExtResource("2_hgddp")
+albedo_texture = ExtResource("2_105b7")
 
 [node name="indoor" unique_id=1119092685 instance=ExtResource("1_105b7")]
 

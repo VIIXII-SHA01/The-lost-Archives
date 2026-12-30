@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bgn20sfsv5evt"]
+
+[ext_resource type="PackedScene" uid="uid://duqhkaxcvkgbf" path="res://glb/meeting_table.glb" id="1_wts2q"]
+[ext_resource type="Texture2D" uid="uid://cc4owrnr8b3xj" path="res://textures/bookshelf_varnish_texture.png" id="2_c0g0h"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6d0j5"]
+albedo_texture = ExtResource("2_c0g0h")
+
+[node name="meeting_table" unique_id=1112068236 instance=ExtResource("1_wts2q")]
+
+[node name="node_0" parent="." index="0" unique_id=1681266818]
+material_override = SubResource("StandardMaterial3D_6d0j5")

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cmgdikxtr53q4"]
+
+[ext_resource type="PackedScene" uid="uid://ciq5vd4fykkaf" path="res://glb/indoor.glb" id="1_8ubg3"]
+[ext_resource type="Texture2D" uid="uid://s4su54h44jto" path="res://textures/gray_texture.jpg" id="2_l4vtu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vyb7n"]
+albedo_texture = ExtResource("2_l4vtu")
+
+[node name="indoor" unique_id=1119092685 instance=ExtResource("1_8ubg3")]
+
+[node name="node_0" parent="." index="0" unique_id=1894789035]
+material_override = SubResource("StandardMaterial3D_vyb7n")

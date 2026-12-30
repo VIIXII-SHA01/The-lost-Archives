@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://sl23qwlht4j7"]
+
+[ext_resource type="PackedScene" uid="uid://b1vuvlhdvkjbi" path="res://glb/desk.glb" id="1_qac07"]
+[ext_resource type="Texture2D" uid="uid://cc4owrnr8b3xj" path="res://textures/bookshelf_varnish_texture.png" id="2_11kyk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sy2p1"]
+albedo_texture = ExtResource("2_11kyk")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kclgq"]
+albedo_texture = ExtResource("2_11kyk")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x8yey"]
+albedo_texture = ExtResource("2_11kyk")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_55bet"]
+albedo_texture = ExtResource("2_11kyk")
+
+[node name="desk" unique_id=1517524703 instance=ExtResource("1_qac07")]
+
+[node name="Cube" parent="." index="0" unique_id=89506476]
+material_override = SubResource("StandardMaterial3D_sy2p1")
+
+[node name="Cube_001" parent="." index="1" unique_id=670536100]
+material_override = SubResource("StandardMaterial3D_kclgq")
+
+[node name="Cube_002" parent="." index="2" unique_id=1723280999]
+material_override = SubResource("StandardMaterial3D_x8yey")
+
+[node name="Cube_003" parent="." index="3" unique_id=1813284163]
+material_override = SubResource("StandardMaterial3D_55bet")

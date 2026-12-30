@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cuq30pwsrqwft"]
+
+[ext_resource type="PackedScene" uid="uid://d22efc4s0dn4g" path="res://glb/vintage_lamp.glb" id="1_5i1qh"]
+[ext_resource type="Texture2D" uid="uid://darlsd443627g" path="res://textures/golden_texture.jpg" id="2_xhtvu"]
+[ext_resource type="Texture2D" uid="uid://1elk43kb2m78" path="res://textures/yellow little bit clean.jpg" id="3_iubne"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_opxnn"]
+albedo_texture = ExtResource("2_xhtvu")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hqoli"]
+albedo_color = Color(2.055, 2.055, 2.055, 0)
+albedo_texture = ExtResource("3_iubne")
+
+[node name="vintage_lamp" unique_id=1689666582 instance=ExtResource("1_5i1qh")]
+
+[node name="node_0" parent="." index="0" unique_id=1048313013]
+material_override = SubResource("StandardMaterial3D_opxnn")
+
+[node name="node_0_001" parent="." index="1" unique_id=1376531481]
+material_override = SubResource("StandardMaterial3D_hqoli")

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cekq06b3t8voj"]
+
+[ext_resource type="PackedScene" uid="uid://e1bq8jobg8x" path="res://glb/arm_chair.glb" id="1_1br17"]
+[ext_resource type="Texture2D" uid="uid://cmu7pylcsnbto" path="res://textures/shiny_brown_varnished_door_texture.jpg" id="2_v04je"]
+[ext_resource type="Texture2D" uid="uid://cajj7lu2ty30k" path="res://textures/door_knob_txtr.jpg" id="3_yw6pp"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c1eu5"]
+albedo_texture = ExtResource("2_v04je")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vpnbd"]
+albedo_texture = ExtResource("3_yw6pp")
+
+[node name="arm_chair" unique_id=1670958401 instance=ExtResource("1_1br17")]
+
+[node name="node_0" parent="." index="0" unique_id=1867129407]
+material_override = SubResource("StandardMaterial3D_c1eu5")
+
+[node name="node_0_001" parent="." index="1" unique_id=1469756855]
+material_override = SubResource("StandardMaterial3D_vpnbd")

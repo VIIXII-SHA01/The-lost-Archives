@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bplyulc20op6h"]
+
+[ext_resource type="PackedScene" uid="uid://cr5cq58wp8uh1" path="res://glb/cabinet.glb" id="1_wnmmj"]
+[ext_resource type="Texture2D" uid="uid://cc4owrnr8b3xj" path="res://textures/bookshelf_varnish_texture.png" id="2_psqpj"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bfdoy"]
+albedo_texture = ExtResource("2_psqpj")
+
+[node name="cabinet" unique_id=1767846074 instance=ExtResource("1_wnmmj")]
+
+[node name="Cube" parent="." index="0" unique_id=575725903]
+material_override = SubResource("StandardMaterial3D_bfdoy")
+
+[node name="Cube_001" parent="." index="1" unique_id=364440873]
+material_override = SubResource("StandardMaterial3D_bfdoy")
+
+[node name="Cube_002" parent="." index="2" unique_id=532852057]
+material_override = SubResource("StandardMaterial3D_bfdoy")
+
+[node name="Cube_003" parent="." index="3" unique_id=1402061011]
+material_override = SubResource("StandardMaterial3D_bfdoy")
+
+[node name="Cube_004" parent="." index="4" unique_id=332834490]
+material_override = SubResource("StandardMaterial3D_bfdoy")
+
+[node name="Cube_005" parent="." index="5" unique_id=536195616]
+material_override = SubResource("StandardMaterial3D_bfdoy")
+
+[node name="Cube_006" parent="." index="6" unique_id=85770377]
+material_override = SubResource("StandardMaterial3D_bfdoy")

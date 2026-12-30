@@ -2,12 +2,19 @@
 
 [ext_resource type="PackedScene" uid="uid://dpkwhxyl0pk2c" path="res://glb/sofa.glb" id="1_8gtnu"]
 [ext_resource type="Texture2D" uid="uid://sdq0hpxxepgq" path="res://textures/sofa_txtr.jpg" id="2_i1y6d"]
+[ext_resource type="Texture2D" uid="uid://cmu7pylcsnbto" path="res://textures/shiny_brown_varnished_door_texture.jpg" id="3_db4jf"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i1y6d"]
 albedo_texture = ExtResource("2_i1y6d")
 uv1_scale = Vector3(3, 2, 1)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bfdoy"]
+albedo_texture = ExtResource("3_db4jf")
+
 [node name="sofa" unique_id=1161845421 instance=ExtResource("1_8gtnu")]
 
-[node name="node_0" parent="." index="0" unique_id=1194410845]
+[node name="node_0" parent="." index="0" unique_id=255647818]
 material_override = SubResource("StandardMaterial3D_i1y6d")
+
+[node name="node_0_001" parent="." index="1" unique_id=590891691]
+material_override = SubResource("StandardMaterial3D_bfdoy")

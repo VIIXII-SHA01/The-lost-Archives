@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://rs6r6cns8bcq"]
+
+[ext_resource type="PackedScene" uid="uid://cqp0qvpbfe6ti" path="res://glb/glass_d_hand.glb" id="1_jtwgo"]
+[ext_resource type="Texture2D" uid="uid://darlsd443627g" path="res://textures/golden_texture.jpg" id="2_wo782"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mk0oj"]
+albedo_texture = ExtResource("2_wo782")
+metallic = 0.22
+
+[node name="glass_d_hand" unique_id=1048619039 instance=ExtResource("1_jtwgo")]
+
+[node name="node_0" parent="." index="0" unique_id=1228516984]
+material_override = SubResource("StandardMaterial3D_mk0oj")

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://q0b4u7ggy7km"]
+
+[ext_resource type="PackedScene" uid="uid://8y6qwb25pb2t" path="res://glb/trash_cart.glb" id="1_xuins"]
+[ext_resource type="Texture2D" uid="uid://c0sckfoxvj4nv" path="res://textures/tv_body.jpg" id="2_dp3ls"]
+[ext_resource type="Texture2D" uid="uid://4f4q05qfeqen" path="res://textures/bottle_txtr.jpg" id="3_r6yx8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w1vut"]
+albedo_texture = ExtResource("2_dp3ls")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2ng1r"]
+albedo_texture = ExtResource("3_r6yx8")
+
+[node name="trash_cart" unique_id=301624085 instance=ExtResource("1_xuins")]
+
+[node name="node_0" parent="." index="0" unique_id=294738002]
+material_override = SubResource("StandardMaterial3D_w1vut")
+
+[node name="node_0_001" parent="." index="1" unique_id=2015516284]
+material_override = SubResource("StandardMaterial3D_2ng1r")

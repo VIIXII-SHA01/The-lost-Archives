@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bmmrox1i2vs6n"]
+
+[ext_resource type="PackedScene" uid="uid://utg0qpreqlw3" path="res://glb/foundation.glb" id="1_ufqbt"]
+[ext_resource type="Texture2D" uid="uid://whjnopnmy86s" path="res://textures/yellow_wall_generated_v1.jpg" id="2_ao5xd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v6wbg"]
+albedo_texture = ExtResource("2_ao5xd")
+uv1_scale = Vector3(10, 1, 1)
+
+[node name="foundation" unique_id=935264514 instance=ExtResource("1_ufqbt")]
+
+[node name="Cube" parent="." index="0" unique_id=2135363430]
+transform = Transform3D(0.9847477, 0, 0, 0, 5.567067, 0, 0, 0, 1, 0, 1.3547535, 0)
+material_override = SubResource("StandardMaterial3D_v6wbg")
