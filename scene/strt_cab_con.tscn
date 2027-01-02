@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cbj8eatgvgm08"]
+
+[ext_resource type="PackedScene" uid="uid://cruk4nhvennar" path="res://glb/strt_cab_con.glb" id="1_emopf"]
+[ext_resource type="Texture2D" uid="uid://cmu7pylcsnbto" path="res://textures/shiny_brown_varnished_door_texture.jpg" id="2_68vcf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w2w63"]
+albedo_texture = ExtResource("2_68vcf")
+
+[node name="strt_cab_con" unique_id=496803995 instance=ExtResource("1_emopf")]
+
+[node name="node_0" parent="." index="0" unique_id=1762559345]
+material_override = SubResource("StandardMaterial3D_w2w63")
